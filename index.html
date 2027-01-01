@@ -2,298 +2,752 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<title>Takayama mùa tuyết</title>
-<meta name="claude:search" content="Lịch trình du lịch 4 ngày Takayama, Shirakawa-go, trượt tuyết Hounokidaira và gợi ý onsen, 22–25/1/2027 cho 4 người. Xem giờ bus, chỗ ăn, chi phí, phương án dự phòng và đánh dấu việc cần đặt. Phong cách retro nhiều màu với nền ca-rô, bảng kẹp giấy và khung cửa sổ máy tính cũ. Travel itinerary, trip planner.">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lịch trình Tokyo tháng 4/2027</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Dela+Gothic+One&family=Lobster&family=Mali:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-:root{--cream:#fffbea;--ink:#15130f;--orange:#fb8722;--yellow:#f6d046;--gold:#edb92b;--navy:#233a7d;--teal:#0bb09a;--red:#fb4d1c;--lime:#a5d315;--disp:"Dela Gothic One",Arial,sans-serif}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:20px}
-body{margin:0;color-scheme:light;background:var(--cream);color:var(--ink);font:600 16px/1.55 Mali,"Comic Sans MS",sans-serif;overflow-x:clip}
-h1,h2,h3,p,ul,ol{margin:0;padding:0}ul,ol{list-style:none}
-a{color:inherit;text-underline-offset:3px}
-:focus-visible{outline:4px solid var(--red);outline-offset:3px}
-.band{padding:clamp(40px,6vw,76px) max(4vw,16px)}
-.wrap{max-width:1120px;margin:auto}
-.grid{background:var(--cream) linear-gradient(#f28a35 2px,transparent 2px) 0 0/52px 52px;background-image:linear-gradient(#f39a50 2px,transparent 2px),linear-gradient(90deg,#f39a50 2px,transparent 2px);background-size:52px 52px}
-.check{background:repeating-conic-gradient(var(--c) 0 25%,#fff 0 50%) 0 0/112px 112px;border-top:3px solid var(--ink)}
-
-/* mở đầu */
-.hero{text-align:center;padding-top:clamp(36px,5vw,60px)}
-h1{position:relative;z-index:1;font:400 clamp(64px,15.5vw,158px)/.98 var(--disp);display:grid;justify-content:center}
-h1 span{display:flex;justify-content:center}
-h1 i{font-style:normal;color:var(--k);-webkit-text-stroke:3px var(--ink);transform:rotate(var(--r));filter:drop-shadow(0 0 0 var(--k));margin-inline:-.01em;text-shadow:5px 6px 0 var(--ink)}
-.village{display:block;width:100%;max-width:1000px;margin:34px auto 0}
-nav{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;max-width:1000px;margin:0 auto}
-nav a{display:block;padding:12px 10px;background:var(--c);color:var(--t,var(--ink));border:3px solid var(--ink);border-radius:14px;box-shadow:5px 5px 0 var(--ink);text-decoration:none;line-height:1.35}
-nav a:hover{transform:translate(2px,2px);box-shadow:3px 3px 0 var(--ink)}
-nav b{display:block;font:400 18px/1.4 var(--disp)}
-
-/* tiêu đề dạng viên thuốc */
-h2{display:flex;align-items:center;gap:14px;width:fit-content;max-width:100%;margin:0 auto 30px;padding:7px 30px 7px 7px;background:var(--cream);border:3px solid var(--ink);border-radius:99px;font:400 clamp(19px,3.7vw,33px)/1.2 var(--disp)}
-h2 svg{flex:none;width:clamp(46px,6vw,58px);background:#fdbb12;border:3px solid var(--ink);border-radius:50%}
-.cols{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:30px;align-items:start}
-.side{display:grid;gap:30px}
-.win,.card{background:var(--cream);border:3px solid var(--ink);box-shadow:9px 9px 0 var(--ink)}
-.win{border-radius:20px;overflow:hidden}
-.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 20px;background:var(--b,var(--yellow));border-bottom:3px solid var(--ink);font-weight:700}
-.bar svg{flex:none;width:72px}
-.card{position:relative;border-radius:14px;padding:22px}
-.card>svg{position:absolute;width:46px;right:-14px;top:-20px}
-h3{font:400 18px/1.35 var(--disp);margin-bottom:8px;padding-right:18px}
-.card p+p{margin-top:10px}
-.day li{display:grid;grid-template-columns:124px 1fr;gap:16px;padding:13px 20px}
-.day li+li{border-top:2px dashed #cfc6a4}
-.day time{font:400 16px/1.5 var(--disp)}
-.day strong{font-weight:700;font-size:17px;display:block}
-.day .bus{background:#ffeaa0}
-.day .last{background:var(--red)}
-.tag{display:inline-block;margin-left:6px;padding:0 9px;background:var(--ink);color:#fff;border-radius:99px;font-size:13px;line-height:1.7}
-.map{display:inline-block;padding:3px 0;font-size:14px}
-
-/* chi phí + việc cần làm */
-.cost li{display:grid;grid-template-columns:1fr auto;gap:4px 14px;padding:10px 20px}
-.cost li div{grid-column:1/-1;height:16px;border:2px solid var(--ink);border-radius:99px;background:#fff;overflow:hidden}
-.cost li div i{display:block;height:100%;width:var(--w);background:var(--f)}
-.cost b{font:400 17px/1.5 var(--disp)}
-.sum{padding:16px 20px;border-top:3px solid var(--ink);background:var(--yellow)}
-.sum b{display:block;font:400 clamp(28px,5vw,40px)/1.2 var(--disp)}
-.todo label{display:grid;grid-template-columns:30px 1fr;gap:14px;padding:12px 20px;cursor:pointer}
-.todo li+li{border-top:2px dashed #cfc6a4}
-.todo input{appearance:none;width:30px;height:30px;margin:0;border:3px solid var(--ink);border-radius:8px;background:#fff;cursor:pointer}
-.todo input:checked{background:var(--lime) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 13l5 5 9-12' fill='none' stroke='%2315130f' stroke-width='4'/%3E%3C/svg%3E") center/contain}
-.todo input:checked+span strong{text-decoration:line-through}
-.todo strong{display:block;font-size:17px}
-.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}
-.three.two{grid-template-columns:repeat(2,minmax(0,1fr))}
-.lbl{display:table;margin:0 0 22px;padding:6px 18px;background:var(--cream);border:3px solid var(--ink);border-radius:99px;font-weight:700}
-.three+.lbl{margin-top:40px}
-.tel li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 12px;padding:5px 0}
-.bye{max-width:640px;margin:auto}
-.bye .in{display:flex;align-items:center;justify-content:center;gap:24px;padding:28px 20px;background:#f47a07}
-.bye .in svg{flex:none;width:104px}
-.bye .in p{padding:12px 22px;background:var(--cream);border:3px solid var(--ink);border-radius:12px;font:400 clamp(18px,4vw,24px)/1.35 var(--disp)}
-.src{max-width:860px;margin:36px auto 0;padding:18px 22px;background:var(--cream);border:3px solid var(--ink);border-radius:14px;font-size:14px}
-.src a{display:inline-block;margin-right:14px;padding:4px 0}
-@media(max-width:820px){.cols,.three,.three.two{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:560px){
- nav{grid-template-columns:1fr 1fr}
- .day li{grid-template-columns:1fr;gap:2px;padding:12px 16px}
- .check{background-size:80px 80px}
- h1 i{-webkit-text-stroke-width:2px;text-shadow:3px 4px 0 var(--ink)}
- .bye .in svg{width:76px}.bye .in{gap:14px}
+:root{
+  --pink:#ff5d8f; --red:#e63946; --orange:#ff9f1c; --yellow:#ffd23f;
+  --green:#2ec4b6; --matcha:#7cb518; --blue:#3a86ff; --indigo:#3d348b; --purple:#9b5de5;
+  --ink:#1d1b3a; --paper:#fff8f0; --card:#ffffff;
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);
+  background:var(--paper);line-height:1.6;font-size:16px}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit}
+h1,h2,h3{line-height:1.2;margin:0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
 
-/* pha mẫu xanh: bảng kẹp giấy, lưới pastel, cửa sổ tím */
-symbol,svg{overflow:visible}
-h2 svg{aspect-ratio:1;height:auto}.card>svg{height:46px}.bar svg{height:20px}
-.tile{background-color:var(--g);background-image:linear-gradient(var(--l) 2px,transparent 2px),linear-gradient(90deg,var(--l) 2px,transparent 2px);background-size:52px 52px;border-top:3px solid var(--ink)}
-.strip{height:84px;background:repeating-conic-gradient(var(--c) 0 25%,#fff 0 50%) 0 0/84px 84px}
-.hero{padding-bottom:44px;border-top:0}
-.board{position:relative;max-width:1040px;margin:auto;background:#fff;border:4px solid var(--ink);padding:clamp(34px,5vw,56px) clamp(12px,3vw,40px) 0}
-.board::before{content:"";position:absolute;z-index:-1;inset:-6px -14px -22px -14px;background:#fbb4fb;border:4px solid var(--ink);transform:rotate(-.9deg)}
-.hero,.clipped{isolation:isolate}
-.clip{position:absolute;z-index:3;width:clamp(76px,13vw,128px);left:-22px;top:-34px}
-.eyes{position:absolute;z-index:3;width:clamp(78px,13vw,130px);right:-20px;top:-34px}
-.hi{position:absolute;z-index:3;width:clamp(58px,9vw,88px);right:-26px;top:47%}
-.love{position:absolute;z-index:3;width:clamp(56px,9vw,86px);left:-26px;top:44%}
-.ovals{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px 22px;margin-top:26px}
-.ovals span{padding:9px 26px;border:3px solid var(--ink);border-radius:50%;background:#fb8bd3;font:400 20px/1.35 Lobster,cursive}
-.ovals .mid{border-radius:99px;background:#6fdce3;font:700 clamp(16px,2.6vw,20px)/1.4 Mali,sans-serif}
-.village{overflow:hidden;max-width:none;width:calc(100% + 2*clamp(12px,3vw,40px));margin:18px calc(-1*clamp(12px,3vw,40px)) 0}
-h1{font-family:"Dela Gothic One","Arial Black",sans-serif}
-h2 .fl{width:58px;margin-right:-52px;background:none;border:0;border-radius:0}
-nav{margin-top:58px}
-h2{font:400 clamp(28px,5.4vw,50px)/1.25 Anton,Impact,"Arial Narrow",sans-serif}
-.clipped h2{position:relative;padding:12px clamp(28px,6vw,64px) 14px;border-radius:0;border-width:4px;background:#fff;margin-bottom:46px}
-.clipped h2::before{content:"";position:absolute;z-index:-1;inset:-5px -12px -15px -10px;background:var(--p,#fbb4fb);border:4px solid var(--ink);transform:rotate(-1.2deg)}
-.clipped h2>svg{position:absolute;width:62px;height:auto;aspect-ratio:auto;left:-34px;top:-34px;background:none;border:0;border-radius:0}
-.clipped .win{background:#7d14d4;padding:0 12px 12px}
-.clipped .win .bar{margin-inline:-12px;margin-bottom:12px}
-.clipped .win .day{background:#fff;border:3px solid var(--ink);border-radius:12px;overflow:hidden}
-.clipped .card{background:#fff}
-.clipped .card h3{margin:-22px -22px 14px;padding:10px 22px;background:var(--hd,#6fdce3);border-bottom:3px solid var(--ink);border-radius:10px 10px 0 0}
-@media(max-width:560px){.clip,.love{left:-12px}.eyes,.hi{right:-12px}.strip{height:60px;background-size:60px 60px}.clipped h2>svg{left:-12px;width:50px}h1{font-size:18vw}h2{padding-right:22px}h2 .fl{width:40px;margin-right:-34px}}
+/* HERO */
+.hero[hidden]{display:none}
+.hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;
+  background:linear-gradient(135deg,var(--indigo),var(--pink) 60%,var(--orange))}
+.hero img{position:absolute;inset:0}
+.hero::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(61,52,139,.35) 0%,rgba(255,93,143,.25) 45%,rgba(29,27,58,.88) 100%)}
+.hero .wrap{position:relative;z-index:2;padding-bottom:56px;width:100%}
+.kicker{display:inline-block;background:var(--yellow);color:var(--ink);font-weight:800;padding:6px 16px;border-radius:999px;
+  font-size:14px;letter-spacing:.04em;text-transform:uppercase;transform:rotate(-2deg)}
+.hero h1{font-size:clamp(40px,8vw,92px);font-weight:900;margin:18px 0 10px;text-shadow:0 4px 24px rgba(0,0,0,.35)}
+.hero h1 span{color:var(--yellow)}
+.hero p{font-size:clamp(17px,2.2vw,22px);max-width:720px;margin:0 0 26px;font-weight:500}
+.stats{display:flex;flex-wrap:wrap;gap:12px}
+.stat{background:rgba(255,255,255,.16);backdrop-filter:blur(8px);border:1.5px solid rgba(255,255,255,.4);
+  border-radius:18px;padding:12px 20px}
+.stat b{display:block;font-size:26px;font-weight:900;line-height:1.1}
+.stat small{font-size:13px;opacity:.95}
+.petal{position:absolute;top:-40px;z-index:3;font-size:22px;animation:fall linear infinite;pointer-events:none}
+@keyframes fall{to{transform:translate(120px,110vh) rotate(540deg)}}
+@media (prefers-reduced-motion:reduce){.petal{display:none}html{scroll-behavior:auto}}
+
+/* NAV */
+nav{position:sticky;top:var(--site-h,0px);z-index:20;background:rgba(255,248,240,.92);backdrop-filter:blur(10px);
+  border-bottom:3px solid var(--ink)}
+nav .wrap{display:flex;gap:8px;overflow-x:auto;padding-top:10px;padding-bottom:10px}
+nav a{flex:none;text-decoration:none;font-weight:700;font-size:14px;padding:7px 15px;border-radius:999px;
+  border:2px solid var(--ink);background:#fff;transition:transform .15s}
+nav a:hover{transform:translateY(-2px) rotate(-1deg);background:var(--yellow)}
+
+/* SECTIONS */
+section{padding:72px 0}
+.title{display:flex;align-items:center;gap:14px;margin-bottom:10px}
+.title .emo{font-size:44px}
+.title h2{font-size:clamp(30px,4.5vw,46px);font-weight:900}
+.lead{font-size:18px;max-width:780px;margin:0 0 32px}
+.band-pink{background:linear-gradient(135deg,#ffe0ec,#fff0d6)}
+.band-blue{background:linear-gradient(135deg,#dff4ff,#e9e4ff)}
+.band-green{background:linear-gradient(135deg,#e2f9e1,#fff7c9)}
+.band-dark{background:linear-gradient(135deg,var(--indigo),#7b2d8e);color:#fff}
+
+.grid{display:grid;gap:20px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.card{background:var(--card);color:var(--ink);border:3px solid var(--ink);border-radius:22px;padding:22px;
+  box-shadow:6px 6px 0 var(--ink)}
+.card h3{font-size:20px;font-weight:800;margin-bottom:8px}
+.card p{margin:0}
+.card ul{margin:8px 0 0;padding-left:20px}
+.card li{margin:4px 0}
+
+/* GROUP */
+.people{display:flex;flex-wrap:wrap;gap:14px}
+.ppl{flex:1 1 180px;border-radius:20px;padding:18px;color:#fff;font-weight:700;border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink)}
+.ppl b{font-size:38px;font-weight:900;display:block;line-height:1}
+.ppl small{font-weight:500;font-size:13px;display:block;margin-top:4px}
+
+/* DAYS */
+.day{border:3px solid var(--ink);border-radius:28px;overflow:hidden;background:#fff;box-shadow:8px 8px 0 var(--ink);margin-bottom:40px}
+.day-head{display:flex;flex-wrap:wrap;align-items:center;gap:16px;padding:18px 24px;color:#fff;background:var(--c)}
+.day-num{font-size:44px;font-weight:900;line-height:1;background:#fff;color:var(--c);border-radius:16px;padding:8px 16px;border:3px solid var(--ink)}
+.day-head h3{font-size:clamp(22px,3vw,30px);font-weight:900}
+.day-head .date{font-weight:600;opacity:.95}
+.badge{margin-left:auto;background:var(--ink);color:#fff;border-radius:999px;padding:6px 14px;font-size:13px;font-weight:700}
+.gallery{display:grid;grid-template-columns:2fr 1fr 1fr;gap:4px;height:300px;background:var(--ink)}
+.ph{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--c),var(--yellow))}
+.ph img{transition:transform .5s}
+.ph:hover img{transform:scale(1.07)}
+.ph span{position:absolute;left:10px;bottom:10px;background:rgba(29,27,58,.82);color:#fff;font-size:12.5px;font-weight:700;
+  padding:4px 11px;border-radius:999px}
+.day-body{display:grid;grid-template-columns:1.6fr 1fr;gap:26px;padding:24px}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{position:relative;padding:0 0 14px 92px;min-height:30px}
+.tl time{position:absolute;left:0;top:0;width:76px;text-align:center;font-weight:800;font-size:13.5px;background:var(--c);
+  color:#fff;border-radius:999px;padding:2px 0}
+.tl li::before{content:"";position:absolute;left:82px;top:10px;bottom:-6px;width:2px;background:#e3dfd6}
+.tl li:last-child::before{display:none}
+.side{display:flex;flex-direction:column;gap:12px}
+.chip{border-radius:16px;padding:12px 14px;font-size:14.5px;border:2px dashed var(--ink)}
+.chip b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.05em}
+.chip.food{background:#fff1d0}.chip.kid{background:#dff4ff}.chip.note{background:#ffe0ec}
+@media(max-width:760px){.gallery{grid-template-columns:1fr 1fr;height:auto}.ph{height:150px}.ph:first-child{grid-column:1/-1;height:210px}
+  .day-body{grid-template-columns:1fr}.badge{margin-left:0}.tl li{padding-left:86px}}
+
+/* FOOD */
+.food{border:3px solid var(--ink);border-radius:22px;overflow:hidden;background:#fff;color:var(--ink);box-shadow:6px 6px 0 var(--ink);
+  transition:transform .2s}
+.food:hover{transform:translateY(-6px) rotate(-.6deg)}
+.food .ph{height:180px;--c:var(--orange)}
+.food div.t{padding:16px 18px 20px}
+.food h3{font-size:21px;font-weight:900}
+.food .where{font-size:13px;font-weight:700;color:var(--red);margin:2px 0 8px}
+.food p{margin:0;font-size:14.5px}
+.tag{display:inline-block;background:var(--ink);color:#fff;border-radius:999px;font-size:12px;font-weight:700;padding:2px 10px;margin:8px 4px 0 0}
+
+/* TABLE */
+.tbl{width:100%;border-collapse:separate;border-spacing:0;background:#fff;color:var(--ink);border:3px solid var(--ink);border-radius:20px;overflow:hidden;
+  box-shadow:6px 6px 0 var(--ink)}
+.tbl th{background:var(--ink);color:#fff;text-align:left;padding:13px 16px;font-size:14px}
+.tbl td{padding:13px 16px;border-top:2px solid #f0ebe0;vertical-align:top}
+.tbl tr:last-child td{background:var(--yellow);font-weight:900;font-size:17px}
+.tbl .vnd{color:var(--red);font-weight:800;white-space:nowrap}
+.tbl .yen{color:#666;white-space:nowrap}
+.scroll{overflow-x:auto;padding:0 8px 10px 0}
+
+/* CONVERTER */
+.conv{display:flex;flex-wrap:wrap;gap:16px;align-items:center;background:var(--yellow);border:3px solid var(--ink);border-radius:22px;
+  padding:20px 24px;box-shadow:6px 6px 0 var(--ink);margin-bottom:28px;color:var(--ink)}
+.conv input{font:inherit;font-size:24px;font-weight:800;width:190px;padding:8px 14px;border:3px solid var(--ink);border-radius:14px}
+.conv output{font-size:28px;font-weight:900;color:var(--red)}
+.quick{display:flex;flex-wrap:wrap;gap:8px;width:100%}
+.quick button{font:inherit;font-weight:700;font-size:13.5px;border:2px solid var(--ink);background:#fff;border-radius:999px;padding:5px 13px;cursor:pointer}
+.quick button:hover{background:var(--pink);color:#fff}
+
+/* CHECKLIST */
+.check{list-style:none;margin:0;padding:0}
+.check li{margin:0 0 10px}
+.check label{display:flex;gap:12px;align-items:flex-start;background:#fff;color:var(--ink);border:2.5px solid var(--ink);border-radius:16px;padding:12px 16px;cursor:pointer}
+.check input{width:22px;height:22px;margin-top:2px;accent-color:var(--pink);flex:none}
+.check input:checked + span{text-decoration:line-through;opacity:.55}
+.check small{display:block;font-weight:700;color:var(--purple)}
+
+.tabs{display:flex;gap:8px;flex:none;padding-right:10px;margin-right:4px;border-right:3px solid var(--ink)}
+nav .tabs a{background:var(--ink);color:#fff;font-size:15px;padding:7px 18px}
+nav .tabs a[aria-current="page"]{background:var(--pink);box-shadow:3px 3px 0 var(--ink)}
+.view[hidden],.links[hidden]{display:none}
+.links{display:flex;gap:8px}
+.weeks{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-bottom:28px}
+.week{border:3px solid var(--ink);border-radius:24px;overflow:hidden;background:#fff;color:var(--ink);box-shadow:6px 6px 0 var(--ink);text-decoration:none;display:block;transition:transform .2s}
+.week:hover{transform:translateY(-6px)}
+.week .ph{height:170px;--c:var(--blue)}
+.week .t{padding:16px 18px 20px}
+.week .no{display:inline-block;background:var(--c);color:#fff;font-weight:800;font-size:13px;border-radius:999px;padding:3px 12px}
+.week h3{font-size:24px;font-weight:900;margin:8px 0 4px}
+.week p{margin:0;font-size:14.5px}
+.wk-head{border-radius:24px;padding:22px 26px;color:#fff;background:var(--c);border:3px solid var(--ink);box-shadow:6px 6px 0 var(--ink);margin:0 0 32px}
+.wk-head h2{font-size:clamp(26px,4vw,40px);font-weight:900}
+.wk-head p{margin:6px 0 0;font-weight:500}
+.ai-form{display:grid;grid-template-columns:repeat(2,1fr);gap:16px 20px;background:#fff;color:var(--ink);border:3px solid var(--ink);border-radius:26px;padding:26px;box-shadow:8px 8px 0 var(--ink)}
+.ai-form .full{grid-column:1/-1}
+.ai-form label{display:block;font-weight:800;font-size:14.5px;margin-bottom:6px}
+.ai-form label small{font-weight:500;color:#666}
+.ai-form input,.ai-form textarea{font:inherit;width:100%;padding:11px 14px;border:2.5px solid var(--ink);border-radius:14px;background:#fffdf8}
+.ai-form input:focus,.ai-form textarea:focus{outline:3px solid var(--pink);outline-offset:1px}
+.ai-form textarea{min-height:84px;resize:vertical}
+.ai-form .lbl{display:block;font-weight:800;font-size:14.5px;margin-bottom:6px}
+.stepper{display:inline-flex;align-items:center;border:2.5px solid var(--ink);border-radius:14px;overflow:hidden;background:#fffdf8}
+.stepper button{width:48px;height:46px;border:0;background:var(--yellow);color:var(--ink);font:inherit;font-size:24px;font-weight:900;line-height:1;cursor:pointer}
+.stepper button:hover:not(:disabled){background:var(--pink);color:#fff}
+.stepper button:disabled{background:#eee9df;color:#a39e92;cursor:not-allowed}
+.stepper button:focus-visible{outline:3px solid var(--pink);outline-offset:-3px}
+.stepper output{min-width:60px;text-align:center;font-size:20px;font-weight:900}
+.ages{display:flex;flex-wrap:wrap;gap:12px}
+.ages[hidden]{display:none}
+.ages div{width:112px}
+.sugg{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.sugg button{font:inherit;font-size:13px;font-weight:700;border:2px solid var(--ink);background:#fff;border-radius:999px;padding:3px 12px;cursor:pointer}
+.sugg button:hover{background:var(--yellow)}
+.ai-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.ai-actions button{font:inherit;font-weight:900;font-size:17px;border:3px solid var(--ink);border-radius:999px;padding:12px 28px;cursor:pointer;box-shadow:4px 4px 0 var(--ink);background:var(--pink);color:#fff}
+.ai-actions button:disabled{opacity:.55;cursor:wait}
+.ai-status{font-weight:700;min-height:1.6em}
+.ai-status.err{color:var(--red)}
+.spin{display:inline-block;width:18px;height:18px;border:3px solid var(--ink);border-top-color:transparent;border-radius:50%;animation:spin 1s linear infinite;vertical-align:-3px;margin-right:8px}
+@keyframes spin{to{transform:rotate(360deg)}}
+#ai-result{margin-top:40px}
+.ai-day .gallery{grid-template-columns:1fr;height:220px}
+@media(max-width:760px){.ai-form{grid-template-columns:1fr}.ai-day .gallery .ph{height:180px}}
+.btn{display:inline-block;background:var(--pink);color:#fff;font-weight:800;text-decoration:none;border:3px solid var(--ink);border-radius:999px;padding:10px 22px;box-shadow:4px 4px 0 var(--ink);margin-top:16px}
+footer{background:var(--ink);color:#d9d6f0;padding:40px 0;font-size:12.5px}
+footer h3{color:#fff;font-size:16px;margin-bottom:10px}
+footer p{margin:0 0 10px}
+.warn{background:#fff;border-left:8px solid var(--red);border-radius:14px;padding:14px 18px;margin-top:26px;font-size:14.5px;color:var(--ink)}
 </style>
+<link rel="stylesheet" href="tabs.css">
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
- <defs>
-  <symbol id="star" viewBox="0 0 100 100"><path d="M50 3l11 23 25-12-9 26 21 11-23 10 10 26-26-9-10 21-10-22-26 9 10-25-21-11 23-9-10-26 25 11z" fill="#a5d315" stroke="#15130f" stroke-width="5" stroke-linejoin="round"/></symbol>
-  <symbol id="flower" viewBox="0 0 100 100"><g stroke="#15130f" stroke-width="4"><g fill="var(--p,#fb4d1c)"><circle cx="50" cy="22" r="18"/><circle cx="77" cy="41" r="18"/><circle cx="67" cy="74" r="18"/><circle cx="33" cy="74" r="18"/><circle cx="23" cy="41" r="18"/></g><circle cx="50" cy="51" r="21" fill="#f6d046"/></g><circle cx="43" cy="47" r="4"/><circle cx="57" cy="47" r="4"/><path d="M41 57q9 9 18 0" fill="none" stroke="#15130f" stroke-width="4" stroke-linecap="round"/></symbol>
-  <symbol id="ctl" viewBox="0 0 72 20"><g fill="none" stroke="#15130f" stroke-width="4"><path d="M4 4h13v13H4zM28 16h14M54 4l13 13M67 4L54 17"/></g></symbol>
-  <symbol id="i-ice" viewBox="0 0 60 60"><g stroke="#15130f" stroke-width="3" stroke-linejoin="round"><path d="M30 9l11 16h-5l9 12H15l9-12h-5z" fill="#8fdcf0"/><path d="M26 37h8v13h-8z" fill="#fb4d1c"/></g></symbol>
-  <symbol id="i-house" viewBox="0 0 60 60"><g stroke="#15130f" stroke-width="3" stroke-linejoin="round"><path d="M16 36h28v13H16z" fill="#fff"/><path d="M30 9l20 29H10z" fill="#fb4d1c"/><path d="M26 39h8v10h-8z" fill="#233a7d"/></g></symbol>
-  <symbol id="i-ski" viewBox="0 0 60 60"><g fill="none" stroke="#15130f" stroke-linecap="round"><path d="M17 11l22 38M43 11L21 49" stroke-width="9"/><path d="M17 11l22 38" stroke="#fb4d1c" stroke-width="4"/><path d="M43 11L21 49" stroke="#fffbea" stroke-width="4"/></g></symbol>
-  <symbol id="i-cup" viewBox="0 0 60 60"><g stroke="#15130f" stroke-width="3" stroke-linejoin="round"><path d="M42 28q11 0 8 9-2 6-10 5" fill="none"/><path d="M14 25h28v13q0 11-14 11T14 38z" fill="#fffbea"/><path d="M22 19q-4-5 0-9M33 19q-4-5 0-9" fill="none" stroke-linecap="round"/></g></symbol>
-  <symbol id="i-list" viewBox="0 0 60 60"><g stroke="#15130f" stroke-width="3" stroke-linejoin="round"><path d="M17 12h26v36H17z" fill="#fffbea"/><path d="M23 22h14M23 30h14M23 38h8" fill="none"/></g></symbol>
-  <symbol id="clip" viewBox="0 0 128 110"><g stroke="#15130f" stroke-width="4" stroke-linejoin="round" fill="#f8ea5b"><path d="M46 44q4 34-32 40L6 104l116-9-4-20q-38 0-42-36z"/><circle cx="60" cy="30" r="27"/><circle cx="60" cy="30" r="15"/></g><circle cx="60" cy="30" r="5" fill="#15130f"/></symbol>
- </defs>
-</svg>
+<div class="site-tabs" role="navigation" aria-label="Các trang của website">
+ <a href="./" aria-current="page">47-95</a>
+ <a href="nhen-nhen-hoi/">Nhền nhện hội</a>
+ <a href="yama-chan/">Yama-chan</a>
+</div>
 
-<header class="band tile hero" style="--g:#3f51c5;--l:#6474db">
- <div class="board">
-  <svg class="clip" viewBox="0 0 128 110" aria-hidden="true"><use href="#clip"/></svg>
-  <svg class="eyes" viewBox="0 0 130 116" aria-hidden="true"><g stroke="#15130f" stroke-width="4"><path d="M44 12c-52 0-52 98 0 98q12 0 22-12 10 12 24 12c50 0 50-98 0-98q-12 0-23 12Q58 12 44 12z" fill="#f2603a"/><ellipse cx="40" cy="56" rx="29" ry="42" fill="#fff"/><ellipse cx="86" cy="56" rx="29" ry="42" fill="#fff"/></g><path d="M29 38q-16 18 0 37 14-2 16-13L33 57l12-7q-3-10-16-12zM75 38q-16 18 0 37 14-2 16-13L79 57l12-7q-3-10-16-12z"/></svg>
-  <svg class="hi" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="42" fill="#1f9b3a" stroke="#1f9b3a" stroke-width="12" stroke-dasharray="6 5"/><text x="50" y="63" text-anchor="middle" font-family="Lobster,cursive" font-size="40" fill="#f8ea5b" transform="rotate(-8 50 50)">Hi!</text></svg>
-  <svg class="love" viewBox="0 0 100 92" aria-hidden="true"><path d="M50 88Q2 52 8 24 18-4 50 18 82-4 92 24 98 52 50 88z" fill="#fb8f94" stroke="#15130f" stroke-width="4"/><path d="M30 38q20 26 42-4" fill="none" stroke="#15130f" stroke-width="5" stroke-linecap="round"/></svg>
-  <h1 aria-label="Takayama"><span aria-hidden="true"><i style="--k:#5a36d6;--r:-3deg">T</i><i style="--k:#fbe71e;--r:4deg">A</i><i style="--k:#f9b3f4;--r:-2deg">K</i><i style="--k:#0db04b;--r:3deg">A</i></span><span aria-hidden="true"><i style="--k:#fb4d1c;--r:5deg">Y</i><i style="--k:#ff960c;--r:-3deg">A</i><i style="--k:#4cc3dd;--r:-4deg">M</i><i style="--k:#fbe71e;--r:3deg">A</i></span></h1>
-  <p class="ovals"><span>Shirakawa-go</span><span class="mid">22–25/1/2027, 4 người lớn</span><span>Hounokidaira</span></p>
- <svg class="village" viewBox="0 0 1000 250" role="img" aria-label="Làng nhà mái tranh Shirakawa-go phủ tuyết">
-  <g stroke="#15130f" stroke-width="4" stroke-linejoin="round">
-   <g fill="none" stroke-width="13"><path d="M780 170a78 78 0 01156 0" stroke="#15130f" stroke-width="21"/><path d="M780 170a78 78 0 01156 0" stroke="#fb4d1c"/><path d="M793 170a65 65 0 01130 0" stroke="#fdb768"/><path d="M806 170a52 52 0 01104 0" stroke="#8ccf6e"/><path d="M819 170a39 39 0 0178 0" stroke="#5b8bf5"/></g>
-   <path d="M-20 235L190 70l90 80 120-118 150 140 110-92 380 165z" fill="#4cc3dd"/>
-   <path d="M190 70l-46 39 24-4 20 14 22-16 20 5zM400 32l-52 51 26-6 24 18 26-20 28 6zM660 80l-36 30 22-4 22 14 20-14 22 6z" fill="#fff"/>
-   <path d="M-10 260v-42q140-36 280-16t270-8 260 6 220 4v56z" fill="#fff"/>
-   <g id="h"><path d="M232 172h136v52H232z" fill="#fffbea"/><path d="M300 52l98 124H202z" fill="#c9772e"/><path d="M300 40l66 84q-16 14-28 0-14 18-34 4-20 14-36-2-16 12-34-2z" fill="#fff"/><path d="M284 190h32v34h-32zM246 188h24v20h-24zM330 188h24v20h-24z" fill="#f6d046"/><path d="M284 142h32v20h-32z" fill="#f6d046"/></g>
-   <use href="#h" x="225" y="8"/>
-   <g fill="#0db04b"><path d="M120 116l34 58h-16l24 42H78l24-42H86zM850 104l38 64h-18l26 48h-92l26-48h-18z"/></g>
-   <path d="M120 116l15 25q-14 8-30 0zM850 104l17 28q-16 9-34 0z" fill="#fff"/>
-   <circle cx="710" cy="199" r="25" fill="#fff"/><circle cx="710" cy="160" r="18" fill="#fff"/><path d="M693 172h34v9h-34z" fill="#fb4d1c"/>
-  </g>
-  <circle cx="704" cy="157" r="3"/><circle cx="717" cy="157" r="3"/><path d="M710 161l13 4-13 2z" fill="#fb8722"/>
- </svg>
- </div>
- <nav aria-label="Các ngày">
-  <a href="#d1" style="--c:var(--orange)"><b>Thứ Sáu 22</b>Phố cổ, rừng băng</a>
-  <a href="#d2" style="--c:#f8ea5b"><b>Thứ Bảy 23</b>Shirakawa-go</a>
-  <a href="#d3" style="--c:var(--navy);--t:#fff"><b>Chủ Nhật 24</b>Trượt tuyết cả ngày</a>
-  <a href="#d4" style="--c:#fbb4fb"><b>Thứ Hai 25</b>Chợ sáng, về nhà</a>
- </nav>
+<header class="hero" id="top">
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/View_of_Mount_Fuji_from_Lake_Ashi.jpg/960px-View_of_Mount_Fuji_from_Lake_Ashi.jpg" alt="Núi Phú Sĩ nhìn từ hồ Ashi, Hakone" onerror="this.remove()">
+  <div class="wrap">
+    <span class="kicker">🌸 Hội bạn Úc · Nhật · Việt Nam</span>
+    <h1>Tokyo <span>tháng 4</span> 2027</h1>
+    <p>8 ngày 7 đêm ăn chơi Tokyo, Kamakura và Hakone. Lịch nhẹ cho gia đình có con nhỏ, ưu tiên đồ ăn ngon và mua sắm.</p>
+    <div class="stats">
+      <div class="stat"><b>10 → 17/4</b><small>Thứ Bảy đến thứ Bảy</small></div>
+      <div class="stat"><b>13 người</b><small>5 gia đình, 3 nước</small></div>
+      <div class="stat"><b>6 + 1 đêm</b><small>Tokyo + ryokan Hakone</small></div>
+      <div class="stat"><b>¥1 = 165đ</b><small>Tỉ giá quy đổi</small></div>
+    </div>
+  </div>
 </header>
-<div class="strip" style="--c:#3f51c5" aria-hidden="true"></div>
 
-<main>
- <section class="band check" style="--c:var(--orange)" id="d1"><div class="wrap">
-  <h2><svg aria-hidden="true"><use href="#i-ice"/></svg>22/1: Phố cổ và rừng băng<svg class="fl" viewBox="0 0 100 100" aria-hidden="true"><use href="#flower"/></svg></h2>
-  <div class="cols"><div class="win"><div class="bar">Thứ Sáu<svg aria-hidden="true"><use href="#ctl"/></svg></div><ol class="day" data-d="0"></ol></div>
-  <div class="side">
-   <div class="card" style="background:#ffeaa0"><svg aria-hidden="true"><use href="#star"/></svg><h3>Lưu ý: check in Airbnb có thể lâu</h3><p>Không có quầy lễ tân nên phải nhận phòng xong mới đi chơi. Có khoảng 2 tiếng sau bữa trưa.</p><p>Hỏi chủ nhà trước: nhận phòng từ mấy giờ, mã cửa, cách vào nhà và số liên lạc khi trục trặc.</p><p>Nếu 16:30 vẫn chưa xong thì bỏ tour 17:10, tối đi Hida no Sato.</p></div>
-   <div class="card"><h3>Mặc thật ấm</h3><p>Rừng băng có thể xuống tới -10°C và không có phòng chờ bus. Mang giày chống trượt.</p><p>Đặt web đến 12:00 trưa cùng ngày, sau đó gọi điện hoặc mua ở quầy nếu còn chỗ.</p></div>
-   <div class="card"><h3>Lỡ tour rừng băng?</h3><p>Xem đèn ở làng Hida no Sato, 17:30–20:30, vé ¥300, đi taxi.</p></div>
-  </div></div>
- </div></section>
-
- <section class="band tile clipped" style="--g:#fbef6b;--l:#ecd94a" id="d2"><div class="wrap">
-  <h2><svg viewBox="0 0 128 110" aria-hidden="true"><use href="#clip"/></svg>23/1: Shirakawa-go, chiều tự do</h2>
-  <div class="cols"><div class="win"><div class="bar" style="--b:var(--orange)">Thứ Bảy<svg aria-hidden="true"><use href="#ctl"/></svg></div><ol class="day" data-d="1"></ol></div>
-  <div class="side">
-   <div class="card"><svg aria-hidden="true"><use href="#star"/></svg><h3>Onsen gần nhất: Green Hotel</h3><p>Đi bộ 6–8 phút từ ga, không cần xe về. Có 2 bồn lộ thiên, mở lại từ 15:00, nhận khách đến 21:00, ¥1.500.</p></div>
-   <div class="card"><h3>Onsen đẹp hơn: Hilton</h3><p>Bồn lộ thiên nhìn ra Bắc Alps, ¥1.500 gồm khăn. Xe miễn phí khoảng 8 phút từ cửa Tây ga: 15:30, 16:30. Về: 17:00, 18:00, 18:40.</p><p>Hỏi trước khách chỉ đến tắm có được đi xe không.</p></div>
-   <div class="card"><h3>Không tắm onsen</h3><p>Dạo phố cổ, thử sake, ăn sushi bò Hida. Cầu đỏ Nakabashi lên đèn từ 16:30.</p></div>
-  </div></div>
- </div></section>
-
- <section class="band check" style="--c:var(--navy)" id="d3"><div class="wrap">
-  <h2><svg aria-hidden="true"><use href="#i-ski"/></svg>24/1: Trượt tuyết Hounokidaira<svg class="fl" viewBox="0 0 100 100" style="--p:#fff" aria-hidden="true"><use href="#flower"/></svg></h2>
-  <div class="cols"><div class="win"><div class="bar" style="--b:#4cc3dd">Chủ Nhật<svg aria-hidden="true"><use href="#ctl"/></svg></div><ol class="day" data-d="2"></ol></div>
-  <div class="side">
-   <div class="card"><svg aria-hidden="true"><use href="#star"/></svg><h3>Mua kiểu nào rẻ?</h3><p>Vé bus + lift ¥5.800, thuê trọn bộ ¥7.400. Tổng <strong>¥13.200</strong>.</p><p>Gói Tebura-ku ¥12.100 chưa gồm bus. Cộng bus khứ hồi thành ¥14.560.</p></div>
-   <div class="card" style="background:#ffeaa0"><h3>Chọn bus về</h3><p>Mệt thì về sớm: 15:46 → 16:31.</p><p>Theo lịch: 16:46 → 17:31.</p><p>Chuyến cuối: 17:46 → 18:31. Chỉ để dự phòng.</p></div>
-  </div></div>
- </div></section>
-
- <section class="band tile clipped" style="--g:#fbb4fb;--l:#f49af0;--p:#6fdce3;--hd:#f8ea5b" id="d4"><div class="wrap">
-  <h2><svg viewBox="0 0 128 110" aria-hidden="true"><use href="#clip"/></svg>25/1: Buổi sáng thong thả</h2>
-  <div class="cols"><div class="win"><div class="bar" style="--b:#f9b3f4">Thứ Hai<svg aria-hidden="true"><use href="#ctl"/></svg></div><ol class="day" data-d="3"></ol></div>
-  <div class="side">
-   <div class="card"><svg aria-hidden="true"><use href="#star"/></svg><h3>Mua gì về?</h3><p>Sake Hida, miso lá hoba, búp bê Sarubobo, dưa muối ở chợ sáng.</p></div>
-   <div class="card" style="background:#ffeaa0"><h3>Tuỳ chọn: Hirayu Onsen</h3><p>Bus 8:40 → 9:38. Hirayu no Mori mở 10:00, có 16 bồn lộ thiên (7 nam, 9 nữ), ¥700.</p><p>Về kịp giải tán: 12:30 → 13:31, hoặc trễ nhất 13:30 → 14:31. Tổng khoảng ¥3.900.</p><p><a class="map" href="https://www.google.com/maps/search/?api=1&query=%E3%81%B2%E3%82%89%E3%82%86%E3%81%AE%E6%A3%AE">Bản đồ</a></p></div>
-   <div class="card"><h3>Đi tàu hay bus sau 15:00?</h3><p>Tuyết có thể làm trễ chuyến. Nên chừa thời gian nếu phải nối chuyến.</p></div>
-  </div></div>
- </div></section>
-
- <section class="band check" style="--c:var(--teal)" id="more"><div class="wrap">
-  <h2><svg aria-hidden="true"><use href="#i-list"/></svg>Gợi ý thêm</h2>
-  <p class="lbl">Gần, hợp chiều 23/1</p>
-  <div class="three">
-   <div class="card"><h3>Matsuri Yatai Kaikan</h3><p>Xem kiệu thật của lễ hội Takayama, trong đền Sakurayama Hachimangu.</p><p>Mùa đông 9:00–16:30, vé ¥1.000. Nên đến trước 15:30.</p><p><a class="map" href="https://www.google.com/maps/search/?api=1&query=%E9%AB%98%E5%B1%B1%E7%A5%AD%E5%B1%8B%E5%8F%B0%E4%BC%9A%E9%A4%A8">Bản đồ</a></p></div>
-   <div class="card"><h3>Higashiyama Walking Course</h3><p>Đường qua các chùa cổ, dài khoảng 4 km, đi chừng 2 tiếng. Cách ga 20 phút đi bộ.</p><p>Tháng 1 có thể có tuyết và trơn. Chỉ nên đi một đoạn, về trước khi trời tối.</p><p><a class="map" href="https://www.google.com/maps/search/?api=1&query=%E6%9D%B1%E5%B1%B1%E9%81%8A%E6%AD%A9%E9%81%93%20%E9%AB%98%E5%B1%B1%E5%B8%82">Bản đồ</a></p></div>
-   <div class="card"><h3>Matsuri no Mori</h3><p>Bảo tàng kiệu lễ hội trong hang, hợp ngày tuyết lớn. Cách ga 10 phút đi xe.</p><p>9:00–17:00, vé ¥1.100. Gọi 0577-37-1000 trước khi đi.</p><p><a class="map" href="https://www.google.com/maps/search/?api=1&query=%E9%A3%9B%E9%A8%A8%E9%AB%98%E5%B1%B1%E3%81%BE%E3%81%A4%E3%82%8A%E3%81%AE%E6%A3%AE">Bản đồ</a></p></div>
+<nav><div class="wrap">
+  <div class="tabs">
+    <a href="#top" id="tab-nhom" aria-current="page">👥 Cả nhóm</a>
+    <a href="#gia-dinh-uc" id="tab-uc">🇦🇺 Gia đình Úc · 3 tuần</a>
+    <a href="#ai" id="tab-ai">✨ Tạo lịch bằng AI</a>
   </div>
-  <p class="lbl">Xa hơn, cần nửa ngày trở lên</p>
-  <div class="three two">
-   <div class="card"><h3>Hida-Furukawa</h3><p>Phố kênh nước và nhà kho tường trắng, vắng hơn Takayama. Tàu 17 phút, ¥240.</p><p>Hợp sáng 25/1: đi 9:39 → 9:56, về 12:14 → 12:31. Lỡ chuyến này thì 15:05 mới có tàu về.</p><p><a class="map" href="https://www.google.com/maps/search/?api=1&query=%E9%A3%9B%E9%A8%A8%E5%8F%A4%E5%B7%9D%20%E7%80%AC%E6%88%B8%E5%B7%9D%E3%81%A8%E7%99%BD%E5%A3%81%E5%9C%9F%E8%94%B5%E8%A1%97">Bản đồ</a></p></div>
-   <div class="card"><h3>Gero Onsen</h3><p>Một trong ba suối nước nóng nổi tiếng nhất Nhật. Tàu thường khoảng 1 tiếng, ¥990.</p><p>Kịp chiều 23/1: đi 14:53 → 16:01, về 18:41 → 19:44. Phải canh giờ tàu, ăn tối muộn hơn.</p><p><a class="map" href="https://www.google.com/maps/search/?api=1&query=%E4%B8%8B%E5%91%82%E6%B8%A9%E6%B3%89">Bản đồ</a></p></div>
-   <div class="card"><h3>Gujo Hachiman</h3><p>Phố cổ ven suối và lâu đài trên núi. Bus khoảng 1 tiếng, ¥2.400 một chiều.</p><p>Sáng 25/1: đi 9:00 → 10:05, về 13:15 → 14:31. Bến xe xa phố cổ, cần đặt taxi 0120-053-155.</p><p><a class="map" href="https://www.google.com/maps/search/?api=1&query=%E9%83%A1%E4%B8%8A%E5%85%AB%E5%B9%A1%20%E5%9F%8E%E4%B8%8B%E7%94%BA">Bản đồ</a></p></div>
-   <div class="card"><h3>Okuhida</h3><p>Vùng onsen trên núi, gồm cả Hirayu. Có cáp treo Shinhotaka ngắm Bắc Alps, khứ hồi ¥3.800.</p><p>Nên dành cả ngày. Chỉ hợp nếu đổi với ngày trượt tuyết 24/1. Gió lớn cáp treo có thể nghỉ.</p><p><a class="map" href="https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E7%A9%82%E9%AB%98%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4">Bản đồ</a></p></div>
+  <div class="links" id="links-nhom">
+    <a href="#nhom">👨‍👩‍👧 Nhóm</a><a href="#lich">🗓️ Lịch trình</a><a href="#an">🍣 Ăn uống</a><a href="#mua">🛍️ Mua sắm</a>
+    <a href="#be">🧸 Con nhỏ</a><a href="#tien">💴 Chi phí</a><a href="#dat">✅ Đặt trước</a><a href="#them">✨ Đề xuất thêm</a>
   </div>
- </div></section>
+  <div class="links" id="links-uc" hidden>
+    <a href="#uc-hokkaido">❄️ Tuần 1 Hokkaido</a><a href="#uc-osaka">🏯 Tuần 2 Osaka</a><a href="#uc-tokyo">🗼 Tuần 3 Tokyo</a>
+    <a href="#uc-phi">💴 Chi phí</a><a href="#uc-khac">🧭 Phương án khác</a>
+  </div>
+</div></nav>
 
- <section class="band grid" style="border-top:3px solid var(--ink)"><div class="wrap">
-  <h2><svg aria-hidden="true"><use href="#i-list"/></svg>Chi phí và việc cần đặt</h2>
-  <div class="cols" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))">
-   <div class="win"><div class="bar" style="--b:var(--teal)">Mỗi người<svg aria-hidden="true"><use href="#ctl"/></svg></div><ul class="cost" id="cost"></ul><p class="sum">Tổng khoảng<b id="sum"></b><span id="grp"></span> Chưa gồm onsen (¥1.500 nếu đi chiều 23/1, khoảng ¥3.900 nếu đi Hirayu 25/1), ăn uống, khách sạn, học trượt và vé đến Takayama.</p></div>
-   <div class="win"><div class="bar">Đánh dấu khi xong<svg aria-hidden="true"><use href="#ctl"/></svg></div><ul class="todo" id="todo"></ul></div>
+<main id="v-nhom" class="view">
+<section id="nhom" class="band-pink"><div class="wrap">
+  <div class="title"><span class="emo">👨‍👩‍👧‍👦</span><h2>Nhóm mình và ngày đi</h2></div>
+  <p class="lead">Đi sau kỳ nghỉ xuân của Nhật (hết khoảng 7/4) và trước Tuần lễ Vàng (từ 29/4): vé, phòng dễ đặt hơn, điểm tham quan bớt đông.</p>
+  <div class="people">
+    <div class="ppl" style="background:var(--blue)">🇦🇺 Úc<b>3</b><small>1 gia đình</small></div>
+    <div class="ppl" style="background:var(--red)">🇯🇵 Nhật<b>1</b><small>Đầu mối tại Tokyo</small></div>
+    <div class="ppl" style="background:var(--orange)">🇻🇳 Việt Nam<b>6</b><small>2 gia đình 3 người</small></div>
+    <div class="ppl" style="background:var(--green)">🇻🇳 Việt Nam<b>2</b><small>1 gia đình 2 người</small></div>
+    <div class="ppl" style="background:var(--purple)">🇻🇳 Việt Nam<b>1</b><small>Đi một mình</small></div>
   </div>
-  <div class="three" style="margin-top:36px">
-   <div class="card"><h3>Tuyết làm trễ bus</h3><p>Tuyến Shirakawa-go có khi trễ hơn 2 tiếng. Xem tình hình trên trang Nohi Bus mỗi sáng.</p></div>
-   <div class="card"><h3>Gọi quán trước</h3><p>Giờ mở cửa lấy từ trang tổng hợp. Chưa xác nhận được giờ của Ajikura Tengoku, Irori và Tarubei.</p></div>
-   <div class="card"><h3>Số điện thoại</h3><ul class="tel"><li><span>Nohi Bus</span><a href="tel:0577321688">0577-32-1688</a></li><li><span>Hilton Takayama</span><a href="tel:0577360001">0577-36-0001</a></li><li><span>Hirayu no Mori</span><a href="tel:0578893338">0578-89-3338</a></li><li><span>Hounokidaira</span><a href="tel:0577792244">0577-79-2244</a></li><li><span>Green Hotel</span><a href="tel:0577335500">0577-33-5500</a></li></ul></div>
+  <div class="grid g3" style="margin-top:28px">
+    <div class="card"><h3>🚫 Mốc cần tránh</h3><ul>
+      <li><b>29/4 – 5/5:</b> Tuần lễ Vàng ở Nhật, giá phòng tăng mạnh.</li>
+      <li><b>Cuối tháng 3 – 5/4:</b> cao điểm hoa anh đào, rất đông.</li>
+      <li><b>Khoảng 16/4 và 30/4:</b> Giỗ Tổ, lễ 30/4 ở Việt Nam, vé máy bay tăng.</li>
+    </ul></div>
+    <div class="card"><h3>🌤️ Thời tiết</h3><p>10–20°C, có mưa rải rác. Mặc nhiều lớp, mang áo khoác mỏng và ô gấp. Hakone lạnh hơn Tokyo vài độ.</p></div>
+    <div class="card"><h3>🌸 Hoa</h3><p>Anh đào ở trung tâm Tokyo đã tàn, nhưng Hakone nở muộn hơn nên vẫn có cơ hội ngắm. Cuối tháng 4 có tử đằng và nemophila.</p></div>
   </div>
- </div></section>
+</div></section>
+
+<section id="lich"><div class="wrap">
+  <div class="title"><span class="emo">🗓️</span><h2>Lịch trình 8 ngày</h2></div>
+  <p class="lead">Mỗi ngày một khu chính, xuất phát khoảng 9:00, về khách sạn trước 20:30. Kamakura và Hakone đi ngày thường để tránh khách cuối tuần.</p>
+  <div id="days"></div>
+</div></section>
+
+<section id="an" class="band-dark"><div class="wrap">
+  <div class="title"><span class="emo">🍣</span><h2>Ăn gì ở đâu</h2></div>
+  <p class="lead">Nhóm 13 người nên đặt bàn trước 2–4 tuần qua Tabelog hoặc Hot Pepper, và chấp nhận ngồi 2–3 bàn cạnh nhau.</p>
+  <div class="grid g3" id="foods"></div>
+</div></section>
+
+<section id="mua" class="band-green"><div class="wrap">
+  <div class="title"><span class="emo">🛍️</span><h2>Mua sắm mỹ phẩm, thuốc</h2></div>
+  <p class="lead">Tập trung vào hai buổi: chiều Chủ nhật ở Ginza (ngày 2) và sáng thứ Sáu ở Ameyoko (ngày 7), để không phải xách đồ đi Hakone.</p>
+  <div class="grid g2">
+    <div class="food"><div class="ph" style="height:220px"><img loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Ueno_20241210_133139.jpg/960px-Ueno_20241210_133139.jpg" alt="Phố Ameyoko, Ueno" onerror="this.remove()"><span>Ameyoko, Ueno</span></div>
+      <div class="t"><h3>Mua ở đâu</h3><ul style="margin:8px 0 0;padding-left:20px;font-size:14.5px">
+        <li><b>Matsumoto Kiyoshi, Sundrug, Welcia:</b> thuốc và mỹ phẩm phổ thông, giá mỗi tiệm khác nhau.</li>
+        <li><b>Ameyoko (Ueno):</b> giá thấp, một số tiệm chỉ nhận tiền mặt và không hoàn thuế.</li>
+        <li><b>@cosme Tokyo (Harajuku):</b> mỹ phẩm theo bảng xếp hạng, có hàng dùng thử.</li>
+        <li><b>Don Quijote:</b> bánh kẹo, quà, mở khuya. Lối đi hẹp, khó đẩy xe nôi.</li>
+        <li><b>Tầng hầm bách hóa:</b> bánh kẹo cao cấp, mua ngày cuối.</li></ul></div></div>
+    <div class="grid" style="align-content:start">
+      <div class="card"><h3>💄 Mỹ phẩm hay mua</h3><p>Kem chống nắng Anessa, Biore UV · dưỡng da Hada Labo, Curel, Shiseido · mặt nạ, tẩy trang · thực phẩm chức năng DHC.</p></div>
+      <div class="card"><h3>💊 Thuốc không kê đơn</h3><p>Giảm đau EVE, Loxonin S · dạ dày Ohta's Isan · miếng dán Salonpas · nhỏ mắt Rohto · miếng dán hạ sốt cho trẻ.</p></div>
+      <div class="card" style="background:#ffe0ec"><h3>🧾 Hoàn thuế và hải quan</h3><ul>
+        <li>Mang hộ chiếu khi mua. Từ tháng 11/2026 Nhật chuyển sang trả thuế trước, hoàn lại khi xuất cảnh.</li>
+        <li>Người đang cư trú tại Nhật không được mua miễn thuế, kể cả mua hộ.</li>
+        <li>Một số thuốc cảm Nhật chứa codeine hoặc pseudoephedrine. Gia đình Úc cần đọc thành phần và khai báo.</li>
+        <li>Chia đều hàng theo người để không bị coi là hàng kinh doanh.</li></ul></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="be" class="band-blue"><div class="wrap">
+  <div class="title"><span class="emo">🧸</span><h2>Đi cùng con nhỏ</h2></div>
+  <p class="lead">Ngày nào cũng có ít nhất một điểm dành cho các bé. Vài điều giúp cả nhà đỡ mệt:</p>
+  <div class="grid g3">
+    <div class="card"><h3>🚃 Tàu xe</h3><p>Dưới 6 tuổi miễn phí, 6–11 tuổi nửa giá. Tránh giờ 7:30–9:00 và 17:30–19:00 khi có xe nôi.</p></div>
+    <div class="card"><h3>👶 Xe nôi</h3><p>Mang loại gấp gọn. Ga lớn có thang máy nhưng phải đi vòng, cộng thêm 10 phút mỗi lần đổi tàu.</p></div>
+    <div class="card"><h3>♨️ Onsen</h3><p>Trẻ còn mặc tã không vào bể chung. Đặt bể riêng (kashikiri) cho từng gia đình.</p></div>
+    <div class="card"><h3>🌋 Owakudani</h3><p>Có khí lưu huỳnh. Trẻ sơ sinh, người hen suyễn, tim mạch, mang thai không nên dừng lâu.</p></div>
+    <div class="card"><h3>🏷️ Thẻ tên</h3><p>Mỗi bé đeo thẻ ghi tên, khách sạn và số điện thoại của người ở Nhật.</p></div>
+    <div class="card"><h3>🩹 Y tế</h3><p>Mua bảo hiểm du lịch có chi trả y tế. Mang sẵn thuốc hạ sốt quen dùng của bé.</p></div>
+  </div>
+</div></section>
+
+<section id="tien" class="band-pink"><div class="wrap">
+  <div class="title"><span class="emo">💴</span><h2>Chi phí ước tính</h2></div>
+  <p class="lead">Tính cho một người lớn, chưa gồm vé máy bay và mua sắm. Quy đổi theo tỉ giá <b>1 yên = 165 đồng</b>.</p>
+  <div class="conv">
+    <label for="yen" style="font-weight:800">Đổi nhanh ¥ → VND</label>
+    <input id="yen" type="number" min="0" step="100" value="1000" inputmode="numeric">
+    <span style="font-size:26px;font-weight:900">=</span>
+    <output id="vnd" for="yen"></output>
+    <div class="quick" id="quick"></div>
+  </div>
+  <div class="scroll"><table class="tbl">
+    <thead><tr><th>Khoản</th><th>Yên Nhật</th><th>Tiền Việt (×165)</th></tr></thead>
+    <tbody id="cost"></tbody>
+  </table></div>
+  <div class="grid g3" style="margin-top:28px">
+    <div class="card"><h3>🏨 Ở đâu</h3><p>Ueno hoặc Asakusa: có tàu thẳng từ Narita, giá thấp hơn Ginza và Shinjuku. Khách sạn kiểu căn hộ có phòng 4–6 người, cần khoảng 5–6 phòng.</p></div>
+    <div class="card"><h3>🚄 Đi lại</h3><p>Thẻ Suica hoặc Pasmo trong Tokyo. Hakone Freepass 2 ngày cộng phụ phí ghế Romancecar. Không cần JR Pass.</p></div>
+    <div class="card"><h3>🧳 Hành lý</h3><p>Đêm Hakone chỉ mang túi nhỏ. Hành lý lớn gửi lại khách sạn Tokyo rồi nhận phòng lại vào ngày 6.</p></div>
+  </div>
+  <div class="warn">⚠️ Giá, giờ mở cửa và ngày lễ trong trang này viết theo mặt bằng chung, chưa tra lại nguồn chính thức cho tháng 4/2027. Cần kiểm tra trước khi đặt.</div>
+</div></section>
+
+<section id="dat"><div class="wrap">
+  <div class="title"><span class="emo">✅</span><h2>Việc cần đặt trước</h2></div>
+  <p class="lead">Visa cho 9 người Việt Nam là việc dài nhất, nộp hồ sơ muộn nhất giữa tháng 2/2027. Hộ chiếu Úc được miễn visa ngắn ngày. Tích vào ô để theo dõi (lưu trên máy của bạn).</p>
+  <ul class="check" id="check"></ul>
+</div></section>
+
+<section id="them" class="band-green"><div class="wrap">
+  <div class="title"><span class="emo">✨</span><h2>Đề xuất thêm</h2></div>
+  <div class="grid g3">
+    <div class="card"><h3>💜 Ngắm hoa khác</h3><p>Tử đằng ở đền Kameido Tenjin (từ khoảng 20/4), nemophila ở công viên Hitachi Seaside cách Tokyo 2 giờ.</p></div>
+    <div class="card"><h3>🗻 Phú Sĩ gần hơn</h3><p>Đổi ngày 7 thành chuyến đi hồ Kawaguchiko. Lễ hội hoa chi anh thường mở từ giữa tháng 4.</p></div>
+    <div class="card"><h3>🏷️ Outlet Gotemba</h3><p>Cách Hakone 40 phút xe buýt. Ghép vào sáng ngày 6 nếu nhóm ưu tiên mua sắm hơn bảo tàng.</p></div>
+    <div class="card"><h3>☔ Ngày mưa</h3><p>teamLab, thủy cung Sumida, bảo tàng Miraikan ở Odaiba, hoặc khu ẩm thực ga Tokyo.</p></div>
+    <div class="card"><h3>👘 Trải nghiệm</h3><p>Mặc kimono ở Asakusa, lớp làm sushi hoặc làm mẫu đồ ăn giả ở Kappabashi cho các bé.</p></div>
+    <div class="card"><h3>📸 Ảnh cả nhóm</h3><p>Thuê thợ chụp 1 giờ ở Asakusa hoặc bên hồ Ashi. Lập quỹ chung bằng yên cho các bữa ăn nhóm.</p></div>
+  </div>
+  <div class="card" style="margin-top:28px;background:var(--yellow)"><h3>❓ Cần chốt với cả nhóm</h3><ul>
+    <li>Tuổi các bé: quyết định Disney hay Ueno, có cần xe nôi, có đi Owakudani không.</li>
+    <li>"1 Nhật" là một người hay một gia đình? Tổng đang tính là 13 người.</li>
+    <li>Mỗi nhóm nghỉ được mấy ngày? Nếu chỉ 5–6 ngày thì bỏ ngày 7 và đi Hakone về trong ngày.</li>
+    <li>Sân bay, giờ đến và giờ về của từng nhóm. Ngân sách khách sạn và ryokan.</li>
+    <li>Ai dị ứng, ăn kiêng, không ăn đồ sống? Ai có hình xăm (cần ryokan có bể riêng)?</li>
+  </ul></div>
+</div></section>
 </main>
 
-<footer class="band check" style="--c:var(--orange)">
- <div class="win bye"><div class="bar" style="--b:#93b5ab">Gửi cả nhóm<svg aria-hidden="true"><use href="#ctl"/></svg></div><div class="in"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="54" cy="54" r="43" fill="#15130f"/><circle cx="48" cy="48" r="43" fill="#fbe71e" stroke="#15130f" stroke-width="4"/><ellipse cx="35" cy="38" rx="5" ry="8"/><ellipse cx="61" cy="38" rx="5" ry="8"/><path d="M25 57q23 26 46 0" fill="none" stroke="#15130f" stroke-width="5" stroke-linecap="round"/></svg><p>Đi chơi vui nhé!</p></div></div>
- <p class="src">Giờ và giá tra ngày 31/12/2026, nên xem lại trước khi đi.<br>
- <a href="https://www.nouhibus.co.jp/route_bus/shirakawago/">Bus Shirakawa-go</a><a href="https://www.nouhibus.co.jp/route_bus/shinhotaka-line/">Bus Hirayu, Hounokidaira</a><a href="https://www.nouhibus.co.jp/bustrip/hyotenkanomori/">Tour rừng băng</a><a href="https://www.nouhibus.co.jp/ticket/">Vé bus + lift</a><a href="https://hounoki-daira.com/price/">Giá Hounokidaira</a><a href="https://www.hiltontakayamaresort.jp/faq/spa">Onsen Hilton</a><a href="https://www.hiltontakayamaresort.jp/access">Xe đưa đón Hilton</a><a href="https://www.hirayunomori.co.jp/onsen/">Hirayu no Mori</a><a href="https://www.kankou-gifu.jp/event/detail_3323.html">Hida no Sato</a><a href="https://www.kankou-gifu.jp/spot/detail_1244.html">Yatai Kaikan</a><a href="https://www.kankou-gifu.jp/spot/detail_1224.html">Higashiyama</a><a href="https://www.kankou-gifu.jp/spot/detail_3305.html">Matsuri no Mori</a><a href="https://www.nouhibus.co.jp/highwaybus/gifu/">Bus Gujo Hachiman</a><a href="https://shinhotaka-ropeway.jp/price/">Cáp treo Shinhotaka</a><a href="https://transit.yahoo.co.jp/">Giờ tàu</a></p>
-</footer>
+<main id="v-uc" class="view" hidden>
+<section id="gia-dinh-uc" class="band-blue"><div class="wrap">
+  <div class="title"><span class="emo">🇦🇺</span><h2>Gia đình Úc: 3 tuần ở Nhật</h2></div>
+  <p class="lead">Đi từ bắc xuống: <b>Hokkaido → Osaka → Tokyo</b>, 22 ngày từ thứ Bảy 27/3 đến thứ Bảy 17/4/2027. Tuần cuối nhập đoàn với cả nhóm ở Tokyo, rồi bay về Úc từ Tokyo.</p>
+  <div class="weeks" id="uc-weeks"></div>
+  <div class="grid g3">
+    <div class="card"><h3>❄️ Vì sao Hokkaido đi trước</h3><p>Tuyết tan dần từng tuần. Cuối tháng 3 các khu trượt tuyết còn mở và bé còn chơi tuyết được; sang giữa tháng 4 thì Hokkaido lỡ cỡ, tuyết bẩn mà hoa chưa nở.</p></div>
+    <div class="card"><h3>🌸 Vì sao Osaka ở giữa</h3><p>Đầu tháng 4 thường là đỉnh hoa anh đào ở Osaka, Kyoto, Nara. Đổi lại, đây cũng là lúc Kyoto đông nhất, nên các điểm nổi tiếng cần đi từ sáng sớm.</p></div>
+    <div class="card"><h3>✈️ Đường bay</h3><p>Bay Úc → Sapporo (nối chuyến ở Tokyo), bay nội địa Sapporo → Osaka, shinkansen Osaka → Tokyo, bay về từ Tokyo. Không phải quay đầu chặng nào.</p></div>
+  </div>
+  <div class="warn">⚠️ Lễ Phục sinh rơi vào 28/3/2027, trùng ngày khởi hành: vé máy bay từ Úc có thể cao hơn. Visa tùy hộ chiếu: hộ chiếu Úc được miễn visa 90 ngày, hộ chiếu Việt Nam phải xin tại cơ quan lãnh sự Nhật ở Úc. Tuyết cuối tháng 3 là tuyết mùa xuân, ướt và nặng, trong thành phố đã tan nhiều.</div>
+</div></section>
+
+<section id="uc-hokkaido"><div class="wrap">
+  <div class="wk-head" style="--c:#3a86ff"><h2>❄️ Tuần 1 · Hokkaido</h2><p>27/3 – 3/4 · Sapporo 3 đêm, Niseko 2 đêm, Noboribetsu 1 đêm, Sapporo 1 đêm</p></div>
+  <div id="uc-days-1"></div>
+</div></section>
+
+<section id="uc-osaka" class="band-pink"><div class="wrap">
+  <div class="wk-head" style="--c:#e63946"><h2>🏯 Tuần 2 · Osaka, Kyoto, Nara</h2><p>3/4 – 10/4 · Ở Osaka cả 7 đêm, đi Kyoto và Nara trong ngày</p></div>
+  <div id="uc-days-2"></div>
+</div></section>
+
+<section id="uc-tokyo"><div class="wrap">
+  <div class="wk-head" style="--c:#9b5de5"><h2>🗼 Tuần 3 · Tokyo cùng cả nhóm</h2><p>10/4 – 17/4 · Theo lịch chung của 13 người</p></div>
+  <div class="scroll"><table class="tbl" id="uc-tokyo-tbl"></table></div>
+  <a class="btn" href="#lich">Xem lịch chi tiết của cả nhóm →</a>
+</div></section>
+
+<section id="uc-phi" class="band-green"><div class="wrap">
+  <div class="title"><span class="emo">💴</span><h2>Chi phí ước tính 3 tuần</h2></div>
+  <p class="lead">Tính cho một người lớn, chưa gồm vé máy bay quốc tế và mua sắm. Quy đổi theo tỉ giá <b>1 yên = 165 đồng</b>.</p>
+  <div class="scroll"><table class="tbl">
+    <thead><tr><th>Khoản</th><th>Yên Nhật</th><th>Tiền Việt (×165)</th></tr></thead>
+    <tbody id="uc-cost"></tbody>
+  </table></div>
+  <div class="warn">⚠️ Đây là ước lượng theo mặt bằng giá chung, chưa tra giá thực tế cho năm 2027. Trẻ em thường rẻ hơn ở vé tàu, vé tham quan và ryokan.</div>
+</div></section>
+
+<section id="uc-khac" class="band-dark"><div class="wrap">
+  <div class="title"><span class="emo">🧭</span><h2>Nếu không chọn Hokkaido</h2></div>
+  <p class="lead">Hokkaido hợp nhất khi cả nhà muốn thấy tuyết. Nếu ưu tiên khác, tuần đặc biệt có thể đổi sang một trong bốn nơi sau.</p>
+  <div class="grid g2" id="uc-alts"></div>
+</div></section>
+</main>
+
+<main id="v-ai" class="view" hidden>
+<section id="ai" class="band-pink"><div class="wrap">
+  <div class="title"><span class="emo">✨</span><h2>Tạo lịch trình bằng AI</h2></div>
+  <p class="lead">Nhập ngày đi và những nơi bạn muốn tới, AI sẽ soạn một lịch trình từng ngày kèm chi phí ước tính. Mỗi lần tạo mất khoảng nửa phút đến một phút. Tính năng dùng hạn mức AI miễn phí chung cho cả nhóm, nên mỗi ngày chỉ tạo được một số lượt nhất định.</p>
+  <form class="ai-form" id="ai-form" novalidate>
+    <div><label for="ai-start">Ngày đi</label><input id="ai-start" type="date" required></div>
+    <div><label for="ai-end">Ngày về <small>(tối đa 21 ngày)</small></label><input id="ai-end" type="date" required></div>
+    <div class="full"><label for="ai-places">Địa điểm muốn tới</label>
+      <input id="ai-places" type="text" maxlength="300" placeholder="Ví dụ: Tokyo, Kyoto, Osaka" required>
+      <div class="sugg" id="ai-sugg"></div></div>
+    <div class="count" role="group" aria-labelledby="ai-adults-l"><span class="lbl" id="ai-adults-l">Người lớn</span>
+      <div class="stepper"><button type="button" data-who="adults" data-step="-1" aria-label="Bớt một người lớn">−</button><output id="ai-adults" aria-live="polite">1</output><button type="button" data-who="adults" data-step="1" aria-label="Thêm một người lớn">+</button></div></div>
+    <div class="count" role="group" aria-labelledby="ai-kids-l"><span class="lbl" id="ai-kids-l">Trẻ em</span>
+      <div class="stepper"><button type="button" data-who="kids" data-step="-1" aria-label="Bớt một trẻ em">−</button><output id="ai-kids" aria-live="polite">0</output><button type="button" data-who="kids" data-step="1" aria-label="Thêm một trẻ em">+</button></div></div>
+    <div class="full ages" id="ai-ages" hidden></div>
+    <div class="full"><label for="ai-code">Mã truy cập <small>(hỏi người tổ chức)</small></label><input id="ai-code" type="text" maxlength="64" autocomplete="off"></div>
+    <div class="full"><label for="ai-notes">Ghi chú thêm <small>(không bắt buộc)</small></label>
+      <textarea id="ai-notes" maxlength="500" placeholder="Ví dụ: thích ăn ramen, muốn tắm onsen, đi nhẹ nhàng, ngân sách vừa phải"></textarea></div>
+    <div class="full ai-actions">
+      <button type="submit" id="ai-go">✨ Tạo lịch trình</button>
+      <span class="ai-status" id="ai-status" role="status" aria-live="polite"></span>
+    </div>
+  </form>
+  <div id="ai-result"></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <h3>Nguồn ảnh</h3>
+  <p>Ảnh lấy từ Wikimedia Commons, tải trực tiếp từ máy chủ Wikimedia nên cần có mạng để hiển thị. Tác giả và giấy phép:</p>
+  <p id="credits"></p>
+</div></footer>
 
 <script>
-{
-// [giờ, việc, ghi chú, từ khoá bản đồ, kiểu: bus | last]
-const days=[[
- ['13:00','Đến ga Takayama','Gửi hành lý lớn ở tủ khoá trong ga, hoặc mang theo đi ăn.'],
- ['13:20','Ăn trưa bò Hida ở Maruaki','Cách ga 5 phút đi bộ, nhận gọi món đến 14:30.','丸明 飛騨高山店'],
- ['14:15 → 16:15','Check in Airbnb','Dành trọn 2 tiếng. Lấy hành lý, tự nhận phòng, xong mới đi chơi.'],
- ['Nếu còn giờ','Dạo phố cổ Sanmachi','Chỉ đi khi đã nhận phòng xong.','高山 古い町並み'],
- ['16:55','Có mặt ở Nohi Bus Center','Ăn nhẹ trước khi đi.','高山濃飛バスセンター'],
- ['17:10 → 20:50','Tour rừng băng Akigami','¥3.500/người, ở lại khoảng 90 phút.','秋神温泉 氷点下の森','bus'],
- ['21:00','Ăn tối ở izakaya Ajihei','Thử gà keichan. Nhận gọi món đến 23:00.','あじ平 高山市']
-],[
- ['7:20 → 8:10','Bus đi Shirakawa-go','Có mặt lúc 7:10. Giờ theo lịch hãng, đối chiếu với vé.','高山濃飛バスセンター','bus'],
- ['8:15','Dạo làng lúc còn vắng','Đường trơn, đi chậm.','白川郷 荻町合掌造り集落'],
- ['9:00','Lên đài ngắm cảnh','Shuttle từ 9:00, khoảng ¥300 một chiều.','荻町城跡展望台'],
- ['10:00','Nhà Wada hoặc bảo tàng nhà gassho','','白川郷 和田家'],
- ['11:30','Ăn trưa trong làng','Soba Yamakoshi hoặc Irori. Về Takayama sẽ không kịp ngồi quán.','蕎麦庄 やまこし 白川村'],
- ['13:15','Ra bến xe','Mua quà xong thì ra sớm 15 phút.','白川郷バスターミナル'],
- ['13:30 → 14:20','Bus về Takayama','Đã đặt chỗ.','','bus'],
- ['14:30 → 18:30','Chiều tự do, chưa chốt','Chọn một trong các gợi ý bên cạnh. Tất cả đều gần ga.'],
- ['19:00','Ăn tối yakiniku ở Ajikura Tengoku','Bò Hida, gần ga. Nên đặt bàn vì là tối thứ Bảy.','味蔵天国 高山']
-],[
- ['7:40 → 8:23','Bus đi Hounokidaira','Mua vé bus + lift ở Nohi Bus Center.','ほおのき平スキー場','bus'],
- ['8:45','Thuê đồ và trượt tuyết','Trượt cả ngày, ăn trưa tại chỗ. Có dốc thoải và lớp học cho người mới.','ほおのき平スキー場'],
- ['16:15','Trả đồ thuê, thay giày','Lift chạy đến 16:30. Không đi giày trượt lên bus.'],
- ['16:46 → 17:31','Bus về Takayama','Trước chuyến cuối 1 chuyến.','','bus'],
- ['19:00','Ăn tối ở Tarubei','Món Hida và sake, cách ga 6 phút.','樽平 高山市']
-],[
- ['8:00','Trả phòng Airbnb','Gửi hành lý ở tủ khoá trong ga.'],
- ['8:30','Chợ sáng Jinya-mae và Miyagawa','Đồ ăn vặt, dưa muối, đồ thủ công.','陣屋前朝市 高山'],
- ['9:30','Tham quan Takayama Jinya','Mở từ 8:45, vé khoảng ¥440–500.','高山陣屋'],
- ['10:30','Cầu đỏ Nakabashi, thử sake','Các lò sake nằm trong phố cổ.','中橋 高山市'],
- ['11:30','Ăn trưa ở Sakaguchiya','Sushi bò Hida và soba. Hoặc ramen Menya Shirakawa.','坂口屋 高山市'],
- ['13:00','Cà phê, lấy hành lý','Lấy ở tủ khoá trong ga.'],
- ['15:00','Giải tán','']
-]];
-document.querySelectorAll('[data-d]').forEach(o=>o.innerHTML=days[o.dataset.d].map(([t,w,n,m,k])=>`<li class="${k?'bus':''} ${k||''}"><time>${t}</time><div><strong>${w}${k=='last'?'<span class="tag">Chuyến cuối</span>':''}</strong>${n}${m?` <a class="map" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(m)}" aria-label="Bản đồ: ${w}">Bản đồ</a>`:''}</div></li>`).join(''));
+const W="https://thumb.wikimedia.org/wikipedia/commons/thumb/";
+const T=(p,f)=>W+p+"/"+f+"/960px-"+f;
+const IMG={
+ tokyo:[T("b/b2","Skyscrapers_of_Shinjuku_2009_January.jpg"),"Tokyo về đêm","Morio","CC BY-SA 3.0"],
+ ramen:[T("c/c3","Shoyu_Ramen%EF%BC%88Tokyo_Ramen%EF%BC%89_-_01.jpg"),"Ramen shoyu","Quercus acuta","CC BY-SA 4.0"],
+ ryokan:[T("2/27","Tamatsukuri_onsen_yado02s3648.jpg"),"Phòng ryokan","663highland","CC BY 2.5"],
+ sensoji:[T("4/43","Sensoji_2023.jpg"),"Chùa Sensoji","Akonnchiroll","CC0"],
+ skytree:[T("8/84","Tokyo_Skytree_2014_%E2%85%A2.jpg"),"Tokyo Skytree","Kakidai","CC BY-SA 3.0"],
+ ginza:[T("5/5b","Ginza-WAKO_at_night.jpg"),"Ginza","Kakidai","CC BY-SA 4.0"],
+ daibutsu:[T("c/c1","The_Great_Buddha_of_K%C5%8Dtoku-in_%28Kamakura_Daibutsu%29.jpg"),"Đại Phật Kamakura","Dandy1022","CC BY-SA 3.0"],
+ enoden:[T("3/36","Enoden_-_Shichirigahama.jpg"),"Tàu Enoden","Kakidai","CC BY-SA 4.0"],
+ hasedera:["https://upload.wikimedia.org/wikipedia/commons/0/0b/HasederaKannondo20120716.jpg","Chùa Hasedera","三人日","CC BY-SA 3.0"],
+ meiji:[T("1/14","Meiji_Shrine_Minami-sando-torii_2023-01-26.jpg"),"Đền Meiji","Asanagi","CC0"],
+ crepe:[T("0/09","Crepes_dsc07085.jpg"),"Crepe","David Monniaux","CC BY-SA 3.0"],
+ shibuya:[T("8/88","Shibuya_Crossing%2C_Aerial.jpg"),"Ngã tư Shibuya","David Kernan","CC BY 4.0"],
+ fuji:[T("b/b5","View_of_Mount_Fuji_from_Lake_Ashi.jpg"),"Phú Sĩ từ hồ Ashi","Quercus acuta","CC0"],
+ owaku:[T("6/6e","A_view_of_Owakudani_and_ropeway%2C_Hakone%2C_Japan4.jpg"),"Cáp treo Owakudani","Joli Rumi","CC BY-SA 4.0"],
+ hakonejinja:[T("c/c7","Hakonejinja_-01.jpg"),"Đền Hakone","Aimaimyi","CC BY-SA 3.0"],
+ openair:[T("9/91","Hakone5.jpg"),"Bảo tàng ngoài trời Hakone","leon&mae","CC BY 2.0"],
+ tower:[T("5/58","Tokyo_Tower_2023.jpg"),"Tháp Tokyo","Akonnchiroll","CC BY-SA 4.0"],
+ zojoji:[T("6/6d","Z%C5%8Dj%C5%8D-ji_20241021.jpg"),"Chùa Zojoji","Supanut Arunoprayote","CC BY 4.0"],
+ disney:[T("4/4b","Tokyo_Disneyland_Cinderella_Castle_2023-07-02.jpg"),"Tokyo Disneyland","LMP 2001","CC BY-SA 4.0"],
+ zoo:[T("3/3a","Ueno_Zoo_2012.JPG"),"Sở thú Ueno","Kakidai","CC BY-SA 3.0"],
+ ameyoko:[T("5/5e","Ueno_20241210_133139.jpg"),"Ameyoko","Ka23 13","CC BY 4.0"],
+ tsukiji:[T("f/fd","2018_Tsukiji_fish_market.jpg"),"Chợ Tsukiji","Kakidai","CC BY-SA 4.0"],
+ sushi:[T("6/60","Sushi_platter.jpg"),"Sushi","chidorian","CC BY-SA 2.0"],
+ daifuku:[T("a/a5","Daifuku_1.jpg"),"Daifuku","Lyzzy","CC BY 2.5"],
+ monja:[T("9/93","Monjayaki-2006-06-25.jpg"),"Monjayaki","Syohei Arai","CC BY-SA 4.0"],
+ shabu:[T("c/c3","Shabu_shabu_udon_in_Tokyo.jpg"),"Shabu-shabu","Syced","CC0"],
+ sukiyaki:[T("3/32","Sukiyaki_01.jpg"),"Sukiyaki","ajari","CC BY 2.0"],
+ sapporo:["https://upload.wikimedia.org/wikipedia/commons/5/54/SapporoCity_Skylines2020.jpg","Sapporo","Nryate","CC BY-SA 4.0"],
+ odori:[T("0/0d","Hokkaido_Sapporo_Odori_Park.jpg"),"Công viên Odori","Nkns","CC BY-SA 3.0"],
+ yotei:[T("c/c7","Yotei-zan-from-hirafu.jpg"),"Núi Yotei nhìn từ Niseko","Oga","CC BY-SA 3.0"],
+ toya:[T("9/92","130922_Lake_Toya_Toyako_Hokkaido_Japan03s3.jpg"),"Hồ Toya","663highland","CC BY 2.5"],
+ nixe:[T("7/79","Noboribetsu_marine_park_nixe.jpg"),"Thủy cung Noboribetsu Nixe","欅","CC BY-SA 3.0"],
+ ainu:[T("8/8a","National_Ainu_Museum_20260822a.jpg"),"Bảo tàng Ainu Upopoy","掬茶","CC BY-SA 4.0"],
+ jingisukan:["https://upload.wikimedia.org/wikipedia/commons/b/bc/Jingisukan_japanese_mutton_barbecue.jpg","Thịt cừu nướng jingisukan","Jesper Rautell Balle","CC BY 3.0"],
+ dotonbori:[T("f/f4","Osaka_Dotonbori_Ebisu_Bridge.jpg"),"Dotonbori","Type specimen","CC BY-SA 3.0"],
+ osakajo:[T("c/ca","Osaka_Castle_03bs3200.jpg"),"Lâu đài Osaka","663highland","CC BY 2.5"],
+ kaiyukan:[T("f/f4","Kaiy%C5%ABkan.jpg"),"Thủy cung Kaiyukan","Sakai Yayoi","CC0"],
+ usj:[T("9/9d","Universal_Studios_in_Japan.jpg"),"Universal Studios Japan","Leeyj0401","CC BY-SA 4.0"],
+ fushimi:[T("0/0e","Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg"),"Fushimi Inari","Basile Morin","CC BY-SA 4.0"],
+ kiyomizu:[T("3/3c","Kiyomizu.jpg"),"Chùa Kiyomizu","Jordy Meow","CC BY-SA 3.0"],
+ nara:[T("b/b4","Nara_Park_-_panoramio_%282%29.jpg"),"Công viên Nara","Feri88","CC BY 3.0"],
+ todaiji:[T("2/2f","T%C5%8Ddai-ji_Kon-d%C5%8D.jpg"),"Chùa Todaiji","Wiiii","CC BY-SA 3.0"],
+ bamboo:[T("8/83","Bamboo_Park%2C_Kyoto_Japan%3B_by_Don_Ramey_Logan.jpg"),"Rừng trúc Arashiyama","Don Ramey Logan","CC BY 4.0"],
+ arashiyama:[T("c/c2","Arashiyama%2C_Part_II_-_Arashiyama7534.jpg"),"Arashiyama","lumoplank","CC0"],
+ himeji:[T("c/c1","Himeji_castle_in_may_2015.jpg"),"Lâu đài Himeji","Nikos Kitsakis","CC BY-SA 4.0"],
+ shinsekai:[T("9/95","Shinsekai_and_Tsutenkaku_at_night_2019-04-12.jpg"),"Shinsekai","Dick Thomas Johnson","CC BY 2.0"],
+ takoyaki:[T("5/5c","%E3%82%BD%E3%83%BC%E3%82%B9%E3%81%A8%E3%83%9D%E3%83%B3%E9%85%A2%E3%81%AE%E3%81%9F%E3%81%93%E7%84%BC%E3%81%8D.jpg"),"Takoyaki","加茂川の民","CC0"],
+ okonomiyaki:[T("5/59","Okonomiyaki_001.jpg"),"Okonomiyaki","ume-y","CC BY 2.0"],
+ shinkansen:[T("e/ef","JR_Series-N700S-J30_Nozomi-4.jpg"),"Shinkansen N700S","MaedaAkihiko","CC BY-SA 4.0"],
+ hirosaki:[T("f/f3","Hirosaki-castle_Aomori_with_Sakura_blossoms.jpg"),"Lâu đài Hirosaki mùa hoa","Si-take","CC BY-SA 3.0"]
+};
+const ph=(k,label)=>!IMG[k]?`<div class="ph" style="--c:var(--green)"><span>${label||""}</span></div>`:`<div class="ph"><img loading="lazy" src="${IMG[k][0]}" alt="${IMG[k][1]}" onerror="this.remove()"><span>${label||IMG[k][1]}</span></div>`;
 
-const yen=n=>'¥'+String(n).replace(/\B(?=(\d{3})+$)/g,'.');
-const cost=[['Trượt tuyết: bus, lift, đồ thuê',13200,'#233a7d'],['Bus Shirakawa-go khứ hồi (đã đặt)',5800,'#edb92b'],['Tour rừng băng',3500,'#fb8722'],['Shuttle đài ngắm cảnh',600,'#a5d315'],['Takayama Jinya',500,'#0bb09a']];
-const sum=cost.reduce((a,c)=>a+c[1],0);
-document.getElementById('cost').innerHTML=cost.map(([n,v,c])=>`<li><span>${n}</span><b>${yen(v)}</b><div><i style="--w:${v/132}%;--f:${c}"></i></div></li>`).join('');
-document.getElementById('sum').textContent=yen(sum);
-document.getElementById('grp').textContent=`Cả nhóm 4 người: ${yen(sum*4)}.`;
+const DAYS=[
+ {c:"#ff5d8f",d:"Thứ Bảy 10/4",t:"Đến Tokyo",b:"Ngủ Tokyo",g:["tokyo","ramen","sensoji"],
+  tl:[["Đến nơi","Các nhóm bay đến Narita hoặc Haneda. Người ở Nhật đón, phát thẻ Suica và SIM."],["15:00","Nhận phòng. Ai đến sớm gửi hành lý rồi dạo quanh khách sạn."],["18:30","Ăn tối nhẹ gần khách sạn, ngủ sớm để quen múi giờ."]],
+  food:"Ramen gần khách sạn. Chia nhóm 4–5 người vì quán nhỏ.",kid:"Không xếp điểm tham quan, để các bé nghỉ sau chuyến bay."},
+ {c:"#e63946",d:"Chủ nhật 11/4",t:"Asakusa · Skytree · Ginza",b:"Ngủ Tokyo",g:["sensoji","skytree","ginza"],
+  tl:[["9:00","Chùa Sensoji và phố Nakamise. Đi sớm vì sau 10:30 rất đông."],["11:00","Tokyo Skytree, đi bộ 20 phút hoặc 1 ga tàu."],["12:30","Ăn trưa sushi băng chuyền tại Solamachi."],["14:30","Ginza: phố Chuo-dori cấm xe chiều cuối tuần. Uniqlo, Matsumoto Kiyoshi, Itoya, Ginza Six."],["18:00","Sang Tsukishima (10 phút) ăn monjayaki."]],
+  food:"Trưa sushi băng chuyền · tối monjayaki ở phố Monja · kem matcha Asakusa.",kid:"Thủy cung Sumida dưới chân Skytree. Nakamise đông, nên địu thay vì xe nôi."},
+ {c:"#2ec4b6",d:"Thứ Hai 12/4",t:"Kamakura · Enoshima",b:"Ngủ Tokyo",g:["daibutsu","enoden","hasedera"],
+  tl:[["8:30","Tàu JR Yokosuka từ ga Tokyo đến Kamakura, khoảng 1 giờ."],["10:00","Tàu Enoden đến ga Hase: Đại Phật Kotoku-in, rồi chùa Hasedera nhìn ra biển."],["12:30","Ăn trưa cơm cá shirasu."],["14:00","Đi Enoden tiếp đến Enoshima ngắm biển, hoặc quay về thăm đền Tsurugaoka Hachimangu."],["15:30","Phố Komachi: đồ ngọt, quà lưu niệm."],["17:00","Về Tokyo. Tối tự do."]],
+  food:"Cơm cá shirasu · đồ ngọt phố Komachi.",kid:"Tàu Enoden chạy sát biển, các bé rất thích. Hasedera nhiều bậc thang."},
+ {c:"#9b5de5",d:"Thứ Ba 13/4",t:"Harajuku · Shibuya",b:"Ngủ Tokyo",g:["shibuya","meiji","crepe"],
+  tl:[["9:30","Đền Meiji, đi bộ trong rừng khoảng 1 giờ."],["11:00","Phố Takeshita: crepe, kẹo bông. Mỹ phẩm tại @cosme Tokyo ngay ga Harajuku."],["12:30","Ăn trưa ramen quanh Harajuku hoặc Omotesando."],["14:00","Omotesando, Kiddy Land."],["16:00","Shibuya: ngã tư Scramble, tượng Hachiko. Lên Shibuya Sky đón hoàng hôn (khoảng 18:10)."],["19:00","Ăn tối lẩu shabu-shabu."]],
+  food:"Crepe Takeshita · ramen · lẩu shabu-shabu ăn thỏa thích.",kid:"Kiddy Land. Shibuya Sky không cho mang xe nôi và túi lên sân thượng, có tủ gửi."},
+ {c:"#3a86ff",d:"Thứ Tư 14/4",t:"Hakone",b:"Ngủ ryokan Hakone",g:["fuji","owaku","hakonejinja"],
+  tl:[["8:30","Tàu Romancecar từ Shinjuku đến Hakone-Yumoto, khoảng 85 phút."],["10:30","Tàu leo núi Hakone Tozan lên Gora, cáp kéo lên Sounzan."],["12:00","Cáp treo qua Owakudani: thung lũng núi lửa, trứng đen. Trời quang thì thấy Phú Sĩ."],["14:00","Tàu trên hồ Ashi sang Moto-Hakone, cổng torii đền Hakone bên hồ."],["16:30","Về ryokan. Tắm onsen, ăn tối kaiseki."]],
+  food:"Trứng đen Owakudani · bữa tối kaiseki tại ryokan.",kid:"Tàu leo núi, cáp treo, tàu trên hồ: ba loại phương tiện trong một ngày. Không dừng lâu ở Owakudani."},
+ {c:"#ff9f1c",d:"Thứ Năm 15/4",t:"Hakone → Tháp Tokyo",b:"Ngủ Tokyo",g:["tower","openair","zojoji"],
+  tl:[["9:30","Bảo tàng ngoài trời Hakone: khu trẻ leo trèo, chỗ ngâm chân nước nóng."],["12:00","Ăn trưa ở Gora hoặc Hakone-Yumoto, mua bánh manju làm quà."],["14:00","Romancecar về Shinjuku, về khách sạn nghỉ."],["17:30","Chùa Zojoji và tháp Tokyo lúc lên đèn."],["19:30","Ăn tối sushi."]],
+  food:"Sushi buổi tối.",kid:"Khu leo trèo ở bảo tàng. Mang thêm tất và quần áo thay."},
+ {c:"#7cb518",d:"Thứ Sáu 16/4",t:"Ngày tự chọn",b:"Ngủ Tokyo",g:["disney","ameyoko","zoo"],
+  tl:[["Cả ngày","Gia đình có trẻ: Tokyo Disneyland hoặc DisneySea. Nhẹ hơn: sở thú Ueno buổi sáng, teamLab Planets buổi chiều."],["Sáng","Nhóm mua sắm: Ameyoko ở Ueno mua thuốc và mỹ phẩm giá tốt."],["Chiều","Shinjuku hoặc Ikebukuro: điện máy, Don Quijote, đồ ngọt tầng hầm bách hóa."],["19:00","Cả nhóm ăn tối chia tay, đặt phòng riêng."]],
+  food:"Sukiyaki hoặc yakiniku chia tay.",kid:"Disney nên có mặt trước giờ mở cửa 30–45 phút."},
+ {c:"#3d348b",d:"Thứ Bảy 17/4",t:"Tsukiji · Ra sân bay",b:"Về nhà",g:["tsukiji","sushi","daifuku"],
+  tl:[["8:00","Chợ ngoài Tsukiji: sushi, trứng cuộn tamagoyaki, dâu, hải sản nướng. Đến trước 9:00."],["10:30","Về khách sạn trả phòng. Ai bay tối gửi hành lý và mua nốt quà."],["Ra sân bay","Có mặt trước giờ bay 3 giờ để kịp làm thủ tục hoàn thuế."]],
+  food:"Sushi sáng · tamagoyaki · daifuku dâu.",kid:"Chợ hẹp và đông, nên địu bé."}
+];
+const dayHTML=(x,i)=>`
+ <article class="day" style="--c:${x.c}">
+  <div class="day-head"><div class="day-num">${x.n||i+1}</div><div><div class="date">${x.d}</div><h3>${x.t}</h3></div><span class="badge">🛏️ ${x.b}</span></div>
+  <div class="gallery">${x.g.map(k=>ph(k)).join("")}</div>
+  <div class="day-body">
+   <ul class="tl">${x.tl.map(r=>`<li><time>${r[0]}</time>${r[1]}</li>`).join("")}</ul>
+   <div class="side"><div class="chip food"><b>🍜 Ăn gì</b>${x.food}</div><div class="chip kid"><b>🧸 Cho các bé</b>${x.kid}</div></div>
+  </div>
+ </article>`;
+document.getElementById("days").innerHTML=DAYS.map(dayHTML).join("");
 
-const todo=[['bus','Bus Shirakawa-go khứ hồi','Đã đặt. Chuyến về 13:30.',1],['ice','Tour rừng băng 22/1','Đặt web ở trang Nohi Bus.'],['ski','Đồ thuê và lớp trượt 24/1','Chủ Nhật nên đông.'],['din','Bàn ăn tối 23/1','Ajikura Tengoku hoặc Maruaki.'],['hotel','Nhắn chủ Airbnb về check in 22/1','Xin nhận phòng từ 14:15, hỏi mã cửa và số liên lạc.'],['pm','Chốt chiều 23/1','Green Hotel, Hilton hoặc dạo phố cổ.'],['warm','Đồ giữ ấm, giày chống trượt','Nhất là cho rừng băng tối 22/1.']];
-let saved={};try{saved=JSON.parse(localStorage.getItem('takayama-todo'))||{}}catch{}
-const box=document.getElementById('todo');
-box.innerHTML=todo.map(([i,t,n,d])=>`<li><label><input type="checkbox" id="t-${i}" ${(saved[i]??d)?'checked':''}><span><strong>${t}</strong>${n}</span></label></li>`).join('');
-box.addEventListener('change',e=>{saved[e.target.id.slice(2)]=e.target.checked;try{localStorage.setItem('takayama-todo',JSON.stringify(saved))}catch{}});
+const FOODS=[
+ ["sushi","Sushi","Solamachi · Ginza · Tsukiji","Băng chuyền hợp trẻ nhỏ: Nemuro Hanamaru, Sushiro, Kura Sushi. Ở chợ Tsukiji có Sushizanmai.",["Ngày 2","Ngày 6","Ngày 8"]],
+ ["monja","Monjayaki","Phố Monja, Tsukishima","Bánh xèo bột loãng kiểu Tokyo, tự nướng trên bàn nóng. Gợi ý: Monja Kondo, Moheji. Để trẻ ngồi phía ngoài.",["Ngày 2"]],
+ ["ramen","Ramen","Ga Tokyo · Harajuku","Tokyo Ramen Street, Afuri, Ippudo, Ichiran. Quán nhỏ nên chia nhóm 4–5 người.",["Ngày 1","Ngày 4"]],
+ ["shabu","Lẩu shabu-shabu","Shibuya","Ăn thỏa thích ở Nabezo hoặc Shabu-yo, nhận đặt bàn nhóm đông.",["Ngày 4"]],
+ ["sukiyaki","Sukiyaki","Asakusa","Asakusa Imahan: giá cao, hợp bữa chia tay cả nhóm.",["Ngày 7"]],
+ ["crepe","Crepe và parfait","Harajuku · Ginza","Crepe phố Takeshita, parfait Shiseido Parlour, kem matcha Suzukien ở Asakusa.",["Ngày 2","Ngày 4"]],
+ ["daifuku","Đồ ngọt mùa dâu","Tsukiji · tầng hầm bách hóa","Tháng 4 còn mùa dâu: daifuku dâu, dâu xiên. Bánh làm quà mua ngày cuối.",["Ngày 3","Ngày 8"]]
+];
+document.getElementById("foods").innerHTML=FOODS.map(f=>`<div class="food">${ph(f[0])}<div class="t"><h3>${f[1]}</h3><div class="where">📍 ${f[2]}</div><p>${f[3]}</p>${f[4].map(t=>`<span class="tag">${t}</span>`).join("")}</div></div>`).join("");
+
+const RATE=165, nf=new Intl.NumberFormat("vi-VN");
+const tr=y=>(y*RATE/1e6).toLocaleString("vi-VN",{maximumFractionDigits:1});
+const COST=[["🏨 Khách sạn Tokyo 6 đêm, chia phòng",60000,90000],["♨️ Ryokan Hakone 1 đêm, 2 bữa",25000,40000],["🍣 Ăn uống 8 ngày",40000,60000],["🚄 Đi lại, gồm Hakone Freepass và Romancecar",20000,25000],["🎟️ Vé tham quan (Skytree, Shibuya Sky, bảo tàng, Disney nếu đi)",10000,20000]];
+const sum=[COST.reduce((a,c)=>a+c[1],0),COST.reduce((a,c)=>a+c[2],0)];
+document.getElementById("cost").innerHTML=[...COST,["Tổng mỗi người lớn",...sum]].map(c=>`<tr><td>${c[0]}</td><td class="yen">¥${nf.format(c[1])} – ¥${nf.format(c[2])}</td><td class="vnd">${tr(c[1])} – ${tr(c[2])} triệu đ</td></tr>`).join("");
+
+const yen=document.getElementById("yen"),vnd=document.getElementById("vnd");
+const upd=()=>{vnd.textContent=nf.format(Math.round((+yen.value||0)*RATE))+" đ"};
+yen.addEventListener("input",upd);upd();
+document.getElementById("quick").innerHTML=[500,1000,3000,5000,10000,30000].map(v=>`<button type="button" data-v="${v}">¥${nf.format(v)}</button>`).join("");
+document.getElementById("quick").addEventListener("click",e=>{if(e.target.dataset.v){yen.value=e.target.dataset.v;upd()}});
+
+const TODO=[["Tháng 1/2027","Chốt ngày đi, danh sách người, tuổi các bé"],["Tháng 1/2027","Đặt vé máy bay"],["Tháng 1/2027","Đặt khách sạn Tokyo và ryokan Hakone, chọn loại hủy miễn phí"],["Giữa tháng 2/2027","Nhóm Việt Nam nộp hồ sơ visa; người ở Nhật chuẩn bị giấy mời, giấy bảo lãnh nếu cần"],["Giữa tháng 3/2027","Đặt vé Romancecar và Hakone Freepass"],["Giữa tháng 3/2027","Đặt Shibuya Sky khung hoàng hôn, vé Disney, teamLab"],["Cuối tháng 3/2027","Đặt bàn: monja Tsukishima, shabu-shabu, bữa chia tay"],["Đầu tháng 4/2027","Bảo hiểm du lịch, eSIM, đổi yên, lập nhóm chat chung"]];
+let saved={};try{saved=JSON.parse(localStorage.getItem("tokyo2027-todo")||"{}")}catch(e){}
+const ul=document.getElementById("check");
+ul.innerHTML=TODO.map((t,i)=>`<li><label><input type="checkbox" data-i="${i}" ${saved[i]?"checked":""}><span><small>${t[0]}</small>${t[1]}</span></label></li>`).join("");
+ul.addEventListener("change",e=>{saved[e.target.dataset.i]=e.target.checked;try{localStorage.setItem("tokyo2027-todo",JSON.stringify(saved))}catch(err){}});
+
+
+/* ===== Gia đình Úc ===== */
+const UC1=[
+ {n:1,c:"#3a86ff",d:"Thứ Bảy 27/3",t:"Bay đến Sapporo",b:"Ngủ Sapporo",g:["sapporo","odori","ramen"],
+  tl:[["Trong ngày","Bay từ Úc, nối chuyến ở Tokyo đến sân bay New Chitose. Tàu JR Rapid Airport vào Sapporo khoảng 40 phút."],["Tối","Nhận phòng gần ga Sapporo hoặc Odori. Ăn ramen miso rồi ngủ sớm."]],
+  food:"Ramen miso Sapporo.",kid:"Không xếp điểm tham quan, để bé nghỉ sau chuyến bay dài."},
+ {n:2,c:"#3a86ff",d:"Chủ nhật 28/3",t:"Sapporo",b:"Ngủ Sapporo",g:["odori","sapporo","jingisukan"],
+  tl:[["9:30","Chợ Nijo: cơm hải sản kaisendon cho bữa sáng muộn."],["11:00","Công viên Odori, tháp truyền hình, tháp đồng hồ."],["14:00","Công viên Shiroi Koibito: xưởng bánh, bé tự làm bánh quy."],["17:30","Cáp treo lên núi Moiwa ngắm thành phố lên đèn."],["19:00","Ăn tối thịt cừu nướng jingisukan."]],
+  food:"Kaisendon chợ Nijo · jingisukan · kem sữa Hokkaido.",kid:"Shiroi Koibito có lớp làm bánh quy cho trẻ, nên đặt trước."},
+ {n:3,c:"#3a86ff",d:"Thứ Hai 29/3",t:"Otaru",b:"Ngủ Sapporo",g:["sapporo","sushi","odori"],
+  tl:[["9:30","Tàu JR từ Sapporo đến Otaru, khoảng 35 phút, đoạn cuối chạy sát biển."],["10:30","Kênh đào Otaru, phố Sakaimachi: thủy tinh, hộp nhạc."],["12:30","Ăn trưa sushi."],["14:00","Bảo tàng hộp nhạc, bánh phô mai LeTAO."],["16:30","Về Sapporo. Tối ăn soup curry."]],
+  food:"Sushi Otaru · bánh phô mai LeTAO · soup curry.",kid:"Bảo tàng hộp nhạc có chỗ cho bé tự lắp một hộp mang về."},
+ {n:4,c:"#2ec4b6",d:"Thứ Ba 30/3",t:"Sapporo → Niseko",b:"Ngủ Niseko",g:["yotei","toya","ramen"],
+  tl:[["9:00","Xe buýt hoặc tàu JR và xe đưa đón đến Niseko, khoảng 2,5 giờ."],["13:00","Nhận phòng, thuê đồ. Buổi chiều bé chơi tuyết, trượt ống ở khu dành cho trẻ."],["17:00","Tắm onsen ngoài trời nhìn núi Yotei."]],
+  food:"Quán izakaya hoặc nhà hàng trong khu Hirafu, nên đặt trước.",kid:"Chọn khách sạn sát chân dốc để đi bộ ra khu chơi tuyết."},
+ {n:5,c:"#2ec4b6",d:"Thứ Tư 31/3",t:"Niseko chơi tuyết",b:"Ngủ Niseko",g:["yotei","toya","jingisukan"],
+  tl:[["9:00","Lớp trượt tuyết cho bé và người mới, có giáo viên nói tiếng Anh."],["12:00","Ăn trưa tại nhà hàng trên dốc."],["14:00","Tự do: trượt tiếp, đi xe trượt tuyết, hoặc ghé trại sữa Milk Kobo ăn bánh su kem."],["17:00","Onsen."]],
+  food:"Bánh su kem và kem sữa Milk Kobo.",kid:"Tuyết cuối mùa mềm, ngã ít đau, hợp cho bé học trượt lần đầu."},
+ {n:6,c:"#ff9f1c",d:"Thứ Năm 1/4",t:"Hồ Toya → Noboribetsu",b:"Ngủ ryokan Noboribetsu",g:["toya","nixe","ryokan"],
+  tl:[["9:30","Rời Niseko đi hồ Toya, khoảng 1 giờ. Ngắm hồ miệng núi lửa, đi tàu ra đảo nếu trời đẹp."],["13:00","Đi tiếp đến Noboribetsu, khoảng 1 giờ."],["15:00","Thung lũng Địa ngục Jigokudani: khói lưu huỳnh, suối nước nóng lộ thiên."],["17:00","Nhận phòng ryokan, tắm onsen, ăn tối kaiseki."]],
+  food:"Bữa tối kaiseki tại ryokan.",kid:"Đường dạo Jigokudani lát gỗ, đi được xe nôi. Đoạn này không có tàu thẳng, nên thuê xe hoặc đặt xe đưa đón."},
+ {n:7,c:"#ff9f1c",d:"Thứ Sáu 2/4",t:"Noboribetsu → Sapporo",b:"Ngủ Sapporo",g:["nixe","ainu","sapporo"],
+  tl:[["9:30","Thủy cung Noboribetsu Marine Park Nixe: chim cánh cụt diễu hành."],["12:30","Bảo tàng Ainu Upopoy ở Shiraoi, cách 20 phút tàu."],["16:00","Tàu JR về Sapporo, khoảng 1 giờ."],["18:30","Mua quà Hokkaido: Shiroi Koibito, Royce, bơ Rokkatei."]],
+  food:"Bữa tối tự do ở Susukino.",kid:"Chim cánh cụt diễu hành thường có 2 suất mỗi ngày, xem giờ trước khi đến."}
+];
+const UC2=[
+ {n:8,c:"#e63946",d:"Thứ Bảy 3/4",t:"Bay Sapporo → Osaka",b:"Ngủ Osaka",g:["dotonbori","takoyaki","okonomiyaki"],
+  tl:[["Sáng","Bay New Chitose đến Osaka (Kansai hoặc Itami), khoảng 2 giờ."],["15:00","Nhận phòng khu Namba hoặc Umeda."],["17:30","Dotonbori lên đèn: biển hiệu Glico, cầu Ebisu."]],
+  food:"Takoyaki, okonomiyaki, kushikatsu ở Dotonbori.",kid:"Dotonbori tối thứ Bảy rất đông, nên địu hoặc nắm tay bé."},
+ {n:9,c:"#e63946",d:"Chủ nhật 4/4",t:"Lâu đài Osaka · Kaiyukan",b:"Ngủ Osaka",g:["osakajo","kaiyukan","takoyaki"],
+  tl:[["9:00","Lâu đài Osaka và công viên Nishinomaru, thường đang mùa hoa anh đào."],["12:30","Ăn trưa rồi đi tàu ra khu cảng."],["14:00","Thủy cung Kaiyukan: cá mập voi."],["17:00","Vòng quay Tempozan ngắm hoàng hôn."]],
+  food:"Picnic bento dưới hoa ở công viên lâu đài.",kid:"Kaiyukan đi theo đường xoắn dốc xuống, đẩy xe nôi dễ."},
+ {n:10,c:"#9b5de5",d:"Thứ Hai 5/4",t:"Universal Studios Japan",b:"Ngủ Osaka",g:["usj","dotonbori","okonomiyaki"],
+  tl:[["8:00","Có mặt trước giờ mở cửa. Vào Super Nintendo World trước vì cần vé hẹn giờ."],["Cả ngày","Khu Harry Potter, Minions, khu trò chơi cho trẻ nhỏ."],["19:00","Về khách sạn."]],
+  food:"Ăn trong công viên; bữa tối nhẹ gần khách sạn.",kid:"Đi ngày thường để hàng ngắn hơn. Kiểm tra chiều cao tối thiểu của từng trò trước khi xếp hàng."},
+ {n:11,c:"#ff5d8f",d:"Thứ Ba 6/4",t:"Kyoto: Fushimi Inari · Kiyomizu",b:"Ngủ Osaka",g:["fushimi","kiyomizu","daifuku"],
+  tl:[["7:30","Tàu từ Osaka đến Fushimi Inari, khoảng 45 phút. Đi sớm để tránh đông."],["10:30","Chùa Kiyomizu, dốc Sannenzaka và Ninenzaka."],["13:00","Ăn trưa, nghỉ ở quán trà."],["15:00","Phố Gion, đền Yasaka, công viên Maruyama ngắm hoa."],["17:30","Về Osaka."]],
+  food:"Đồ ngọt matcha, yatsuhashi, đậu phụ Kyoto.",kid:"Fushimi Inari chỉ cần đi đến chặng nghỉ đầu tiên, khoảng 30 phút, không cần leo hết núi."},
+ {n:12,c:"#7cb518",d:"Thứ Tư 7/4",t:"Nara",b:"Ngủ Osaka",g:["nara","todaiji","osakajo"],
+  tl:[["9:00","Tàu Kintetsu từ Namba đến Nara, khoảng 40 phút."],["10:00","Công viên Nara: cho hươu ăn bánh."],["11:30","Chùa Todaiji và tượng Đại Phật."],["13:00","Ăn trưa, xem giã bánh mochi ở Nakatanidou."],["15:30","Về Osaka nghỉ sớm."]],
+  food:"Mochi ngải cứu Nakatanidou · sushi gói lá hồng.",kid:"Hươu khá dạn và có thể giật đồ ăn, người lớn nên cầm bánh giúp bé."},
+ {n:13,c:"#2ec4b6",d:"Thứ Năm 8/4",t:"Kyoto: Arashiyama",b:"Ngủ Osaka",g:["bamboo","arashiyama","himeji"],
+  tl:[["8:00","Tàu đến Arashiyama. Rừng trúc đẹp và vắng nhất trước 9:00."],["9:30","Chùa Tenryuji, cầu Togetsukyo."],["11:00","Tàu Sagano Romantic chạy dọc hẻm núi, hoặc công viên khỉ Iwatayama."],["13:00","Ăn trưa bên sông."],["15:30","Về Osaka."]],
+  food:"Mì soba, kem matcha ở Arashiyama.",kid:"Phương án thay: lâu đài Himeji mùa hoa, 30 phút shinkansen từ Shin-Osaka."},
+ {n:14,c:"#ff9f1c",d:"Thứ Sáu 9/4",t:"Osaka thong thả",b:"Ngủ Osaka",g:["shinsekai","takoyaki","dotonbori"],
+  tl:[["10:00","Chợ Kuromon: hải sản nướng, dâu, thịt bò xiên."],["12:30","Bảo tàng Cup Noodles ở Ikeda: bé tự làm cốc mì của mình."],["16:00","Shinsekai và tháp Tsutenkaku."],["18:00","Mua sắm Shinsaibashi, giặt đồ, xếp vali."]],
+  food:"Kushikatsu ở Shinsekai.",kid:"Ngày nhẹ để lấy sức trước tuần đi cùng cả nhóm."},
+ {n:15,c:"#3d348b",d:"Thứ Bảy 10/4",t:"Shinkansen → Tokyo, nhập đoàn",b:"Ngủ Tokyo",g:["shinkansen","fuji","tokyo"],
+  tl:[["10:00","Shinkansen Nozomi từ Shin-Osaka đến Tokyo, khoảng 2,5 giờ."],["13:00","Đến Tokyo, về khách sạn chung của nhóm ở Ueno hoặc Asakusa."],["18:30","Ăn tối cùng cả nhóm: ngày 1 của lịch chung."]],
+  food:"Bento ekiben trên tàu · ramen tối cùng nhóm.",kid:"Chọn ghế dãy E bên phải để thấy núi Phú Sĩ sau khoảng 2 giờ, nếu trời quang."}
+];
+document.getElementById("uc-days-1").innerHTML=UC1.map(dayHTML).join("");
+document.getElementById("uc-days-2").innerHTML=UC2.map(dayHTML).join("");
+
+document.getElementById("uc-weeks").innerHTML=[
+ ["#uc-hokkaido","yotei","#3a86ff","Tuần 1 · 27/3 – 3/4","Hokkaido","Sapporo, Otaru, chơi tuyết ở Niseko, onsen Noboribetsu."],
+ ["#uc-osaka","osakajo","#e63946","Tuần 2 · 3/4 – 10/4","Osaka","Ở Osaka, đi Kyoto và Nara trong ngày, đúng mùa hoa anh đào."],
+ ["#uc-tokyo","tower","#9b5de5","Tuần 3 · 10/4 – 17/4","Tokyo","Đi chung với cả nhóm: Tokyo, Kamakura, Hakone."]
+].map(w=>`<a class="week" href="${w[0]}" style="--c:${w[2]}">${ph(w[1])}<div class="t"><span class="no">${w[3]}</span><h3>${w[4]}</h3><p>${w[5]}</p></div></a>`).join("");
+
+document.getElementById("uc-tokyo-tbl").innerHTML="<thead><tr><th>Ngày của gia đình</th><th>Ngày</th><th>Lịch chung</th></tr></thead><tbody>"+
+ DAYS.map((x,i)=>`<tr><td>Ngày ${15+i}</td><td>${x.d}</td><td>${i==0?"Từ Osaka lên, nhập đoàn":x.t}</td></tr>`).join("")+
+ `<tr><td>Ngày 22</td><td>Tối 17/4</td><td>Bay về Úc từ Tokyo</td></tr></tbody>`;
+
+const UCCOST=[["❄️ Chỗ ở Hokkaido 7 đêm (gồm 1 đêm ryokan)",50000,90000],["🏯 Khách sạn Osaka 7 đêm",40000,70000],["🍜 Ăn uống 14 ngày",70000,100000],["✈️ Bay nội địa Sapporo → Osaka",10000,20000],["🚄 Shinkansen Osaka → Tokyo",14000,15000],["🚃 Tàu, xe buýt ở Hokkaido và Kansai",25000,40000],["🎿 Thuê đồ, lớp trượt tuyết, USJ, vé tham quan",25000,45000],["🗼 Tuần Tokyo theo lịch chung",155000,235000]];
+const ucSum=[UCCOST.reduce((a,c)=>a+c[1],0),UCCOST.reduce((a,c)=>a+c[2],0)];
+document.getElementById("uc-cost").innerHTML=[...UCCOST,["Tổng 3 tuần mỗi người lớn",...ucSum]].map(c=>`<tr><td>${c[0]}</td><td class="yen">¥${nf.format(c[1])} – ¥${nf.format(c[2])}</td><td class="vnd">${tr(c[1])} – ${tr(c[2])} triệu đ</td></tr>`).join("");
+
+document.getElementById("uc-alts").innerHTML=[
+ ["hirosaki","Tohoku đuổi theo hoa anh đào","17/4 – 24/4, sau tuần Tokyo","Hoa nở dần lên phía bắc: Kakunodate, Hirosaki thường đẹp nhất khoảng 20–25/4. Đổi thứ tự thành Osaka → Tokyo → Tohoku và về trước Tuần lễ Vàng."],
+ ["himeji","Hiroshima, Miyajima, Himeji","Ghép liền với tuần Osaka","Đi shinkansen về phía tây: cổng torii nổi Miyajima, công viên Hòa bình, lâu đài Himeji. Di chuyển ít nhất trong các phương án."],
+ ["none","Okinawa","Trước tuần Osaka","Ấm 22–25°C, biển xanh, thủy cung Churaumi. Hợp nếu muốn nghỉ dưỡng thay vì tuyết, nhưng nước biển tháng 4 còn hơi lạnh."],
+ ["arashiyama","Kanazawa, Takayama, Shirakawa-go","Giữa Osaka và Tokyo","Phố cổ, làng mái tranh, vườn Kenrokuen. Nằm trên đường từ Osaka lên Tokyo nên không cần bay."]
+].map(a=>`<div class="food">${ph(a[0])}<div class="t"><h3>${a[1]}</h3><div class="where">🗓️ ${a[2]}</div><p>${a[3]}</p></div></div>`).join("");
+
+
+/* ===== Tạo lịch bằng AI ===== */
+// Cloudflare Worker giữ API key và kiểm tra mã truy cập, code ở server/worker.js.
+const AI_ENDPOINT="https://gowithme-api-server.enchan123456.workers.dev/api/plan";
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const AI_IMG=[["asakusa","sensoji"],["skytree","skytree"],["ginza","ginza"],["shibuya","shibuya"],["harajuku","meiji"],["disney","disney"],["ueno","zoo"],["tsukiji","tsukiji"],["kamakura","daibutsu"],["enoshima","enoden"],["hakone","fuji"],["kawaguchi","fuji"],["phu si","fuji"],["fuji","fuji"],["universal","usj"],["arashiyama","bamboo"],["kyoto","fushimi"],["nara","nara"],["himeji","himeji"],["osaka","dotonbori"],["niseko","yotei"],["toya","toya"],["sapporo","sapporo"],["hokkaido","yotei"],["hirosaki","hirosaki"],["tokyo","tower"]];
+const AI_COLORS=["#ff5d8f","#e63946","#2ec4b6","#9b5de5","#3a86ff","#ff9f1c","#7cb518","#3d348b"];
+const plain=t=>String(t||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d");
+const aiImg=area=>{const a=plain(area);const hit=AI_IMG.find(([k])=>a.includes(k));return hit?hit[1]:null};
+const fmtDate=d=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(d||"");return m?`${+m[3]}/${+m[2]}/${m[1]}`:String(d||"")};
+const $=id=>document.getElementById(id);
+
+function renderPlan(plan){
+ const days=(plan.days||[]).map((d,i)=>{const k=aiImg(d.area);return `
+ <article class="day ai-day" style="--c:${AI_COLORS[i%AI_COLORS.length]}">
+  <div class="day-head"><div class="day-num">${i+1}</div><div><div class="date">${esc(d.weekday)} ${esc(fmtDate(d.date))}</div><h3>${esc(d.area)}</h3></div></div>
+  ${k?`<div class="gallery">${ph(k)}</div>`:""}
+  <div class="day-body">
+   <ul class="tl">${(d.schedule||[]).map(r=>`<li><time>${esc(r.time)}</time>${esc(r.activity)}</li>`).join("")}</ul>
+   <div class="side">${d.food?`<div class="chip food"><b>🍜 Ăn gì</b>${esc(d.food)}</div>`:""}${d.tip?`<div class="chip note"><b>💡 Lưu ý</b>${esc(d.tip)}</div>`:""}</div>
+  </div>
+ </article>`}).join("");
+ const cost=(plan.cost||[]).filter(c=>Number.isFinite(+c.yen_min)&&Number.isFinite(+c.yen_max));
+ const sum=[cost.reduce((a,c)=>a+ +c.yen_min,0),cost.reduce((a,c)=>a+ +c.yen_max,0)];
+ const costHTML=cost.length?`<h3 style="font-size:26px;font-weight:900;margin:8px 0 16px">💴 Chi phí ước tính mỗi người lớn</h3>
+  <div class="scroll"><table class="tbl"><thead><tr><th>Khoản</th><th>Yên Nhật</th><th>Tiền Việt (×165)</th></tr></thead><tbody>${
+   [...cost.map(c=>[esc(c.item),+c.yen_min,+c.yen_max]),["Tổng",...sum]].map(c=>`<tr><td>${c[0]}</td><td class="yen">¥${nf.format(c[1])} – ¥${nf.format(c[2])}</td><td class="vnd">${tr(c[1])} – ${tr(c[2])} triệu đ</td></tr>`).join("")
+  }</tbody></table></div>`:"";
+ const notes=(plan.notes||[]).length?`<div class="card" style="margin-top:28px;background:var(--yellow)"><h3>📝 Ghi chú</h3><ul>${plan.notes.map(n=>`<li>${esc(n)}</li>`).join("")}</ul></div>`:"";
+ $("ai-result").innerHTML=`<div class="wk-head" style="--c:var(--indigo)"><h2>${esc(plan.title||"Lịch trình của bạn")}</h2><p>${esc(plan.summary||"")}</p></div>
+  ${days}${costHTML}${notes}
+  <div class="warn">⚠️ Lịch trình do AI soạn. Giá, giờ mở cửa và ngày lễ là ước lượng, cần kiểm tra lại trước khi đặt.</div>`;
 }
+
+const aiStatus=(msg,err,busy)=>{const el=$("ai-status");el.className="ai-status"+(err?" err":"");el.innerHTML=(busy?'<span class="spin"></span>':"")+esc(msg)};
+const AI_FIELDS=["start","end","places","notes","code"];
+// Người đi: ages có một phần tử cho mỗi trẻ em, "" là chưa nhập tuổi.
+const MAX_ADULTS=20,MAX_KIDS=10,MAX_AGE=17;
+const party={adults:1,ages:[]};
+const ageOk=a=>a===""||(/^\d{1,2}$/.test(a)&&+a<=MAX_AGE);
+const peopleText=()=>{
+ const n=party.ages.length;if(!n)return `${party.adults} người lớn`;
+ return `${party.adults} người lớn, ${n} trẻ em (${party.ages.map(a=>a===""?"chưa rõ tuổi":a==="0"?"dưới 1 tuổi":a+" tuổi").join(", ")})`;
+};
+function renderParty(){
+ const n=party.ages.length;
+ $("ai-adults").textContent=party.adults;$("ai-kids").textContent=n;
+ const off=(who,step,v)=>{document.querySelector(`.stepper [data-who="${who}"][data-step="${step}"]`).disabled=v};
+ off("adults",-1,party.adults<=1);off("adults",1,party.adults>=MAX_ADULTS);off("kids",-1,n<=0);off("kids",1,n>=MAX_KIDS);
+ $("ai-ages").hidden=!n;
+ $("ai-ages").innerHTML=party.ages.map((a,i)=>`<div><label for="ai-age-${i}">Tuổi bé ${i+1}</label><input id="ai-age-${i}" data-i="${i}" type="number" inputmode="numeric" min="0" max="${MAX_AGE}" step="1" placeholder="Tuổi" value="${esc(a)}"></div>`).join("");
+}
+$("ai-form").addEventListener("click",e=>{
+ const b=e.target.closest(".stepper button");if(!b)return;
+ const step=+b.dataset.step;
+ if(b.dataset.who==="adults")party.adults=Math.min(MAX_ADULTS,Math.max(1,party.adults+step));
+ else if(step<0)party.ages.pop();
+ else if(party.ages.length<MAX_KIDS)party.ages.push("");
+ renderParty();
+});
+$("ai-ages").addEventListener("input",e=>{party.ages[+e.target.dataset.i]=e.target.validity.badInput?"?":e.target.value.trim()});
+try{const f=JSON.parse(localStorage.getItem("tokyo2027-ai-form")||"{}");AI_FIELDS.forEach(k=>{if(f[k])$("ai-"+k).value=f[k]});
+ const q=f.party;if(q&&Number.isInteger(q.adults)&&q.adults>=1&&q.adults<=MAX_ADULTS&&Array.isArray(q.ages)){party.adults=q.adults;party.ages=q.ages.slice(0,MAX_KIDS).map(a=>ageOk(String(a))?String(a):"")}
+ const last=JSON.parse(localStorage.getItem("tokyo2027-ai-plan")||"null");if(last&&last.days)renderPlan(last)}catch(e){}
+renderParty();
+$("ai-sugg").innerHTML=["Tokyo","Kyoto","Osaka","Nara","Hakone","Kamakura","Hokkaido","Okinawa","Hiroshima","Kanazawa","Núi Phú Sĩ"].map(v=>`<button type="button">${v}</button>`).join("");
+$("ai-sugg").addEventListener("click",e=>{if(e.target.tagName!=="BUTTON")return;const inp=$("ai-places"),cur=inp.value.split(",").map(x=>x.trim()).filter(Boolean),v=e.target.textContent;if(!cur.includes(v))cur.push(v);inp.value=cur.join(", ");inp.focus()});
+if(!AI_ENDPOINT)aiStatus("Máy chủ AI chưa được kết nối.",true);
+
+let aiQuotaOut=false;
+$("ai-form").addEventListener("submit",async e=>{
+ e.preventDefault();
+ const v=Object.fromEntries(AI_FIELDS.map(k=>[k,$("ai-"+k).value.trim()]));
+ if(aiQuotaOut)return;
+ if(!v.start||!v.end)return aiStatus("Hãy chọn ngày đi và ngày về.",true);
+ const n=Math.round((new Date(v.end)-new Date(v.start))/864e5)+1;
+ if(!(n>=1))return aiStatus("Ngày về phải sau ngày đi.",true);
+ if(n>21)return aiStatus("Chỉ lập được lịch tối đa 21 ngày.",true);
+ if(!v.places)return aiStatus("Hãy nhập ít nhất một địa điểm.",true);
+ const badAge=party.ages.findIndex(a=>!ageOk(a));
+ if(badAge>=0){aiStatus(`Tuổi bé ${badAge+1} phải là số từ 0 đến ${MAX_AGE}.`,true);$("ai-age-"+badAge).focus();return}
+ v.people=peopleText();
+ if(!AI_ENDPOINT)return aiStatus("Máy chủ AI chưa được kết nối.",true);
+ if(!v.code)return aiStatus("Hãy nhập mã truy cập.",true);
+ try{localStorage.setItem("tokyo2027-ai-form",JSON.stringify({...v,party}))}catch(err){}
+ const btn=$("ai-go");btn.disabled=true;aiStatus(`Đang soạn lịch ${n} ngày, vui lòng chờ khoảng một phút…`,false,true);
+ try{
+  const res=await fetch(AI_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(v)});
+  const data=await res.json().catch(()=>({}));
+  if(res.status===429&&data.quota==="day")aiQuotaOut=true;
+  if(!res.ok||!data.plan)throw new Error(data.error||`Máy chủ báo lỗi ${res.status}.`);
+  renderPlan(data.plan);aiStatus("Đã tạo xong lịch trình.");
+  try{localStorage.setItem("tokyo2027-ai-plan",JSON.stringify(data.plan))}catch(err){}
+  $("ai-result").scrollIntoView();
+ }catch(err){aiStatus(err instanceof TypeError?"Không kết nối được tới máy chủ AI.":err.message,true)}
+ finally{btn.disabled=aiQuotaOut;if(aiQuotaOut)btn.textContent="Đã hết lượt hôm nay"}
+});
+
+/* ===== Tabs ===== */
+function route(){
+ const h=location.hash.slice(1);
+ const view=h==="ai"||h.startsWith("ai-")?"ai":(h==="gia-dinh-uc"||h.startsWith("uc-")?"uc":"nhom");
+ for(const v of ["nhom","uc","ai"]){
+  document.getElementById("v-"+v).hidden=v!==view;
+  const links=document.getElementById("links-"+v); if(links)links.hidden=v!==view;
+  const tab=document.getElementById("tab-"+v); if(v===view)tab.setAttribute("aria-current","page"); else tab.removeAttribute("aria-current");
+ }
+ document.querySelector(".hero").hidden=view!=="nhom";
+ const el=h&&document.getElementById(h); if(el)el.scrollIntoView(); else scrollTo(0,0);
+}
+addEventListener("hashchange",route); route();
+
+document.getElementById("credits").textContent=Object.values(IMG).map(v=>`${v[1]}: ${v[2]} (${v[3]})`).join(" · ");
+
+const hero=document.querySelector(".hero");
+for(let i=0;i<14;i++){const p=document.createElement("span");p.className="petal";p.textContent="🌸";p.setAttribute("aria-hidden","true");
+ p.style.left=(Math.random()*100)+"%";p.style.animationDuration=(8+Math.random()*9)+"s";p.style.animationDelay=(-Math.random()*12)+"s";p.style.fontSize=(14+Math.random()*16)+"px";hero.appendChild(p)}
 </script>
 </body>
 </html>

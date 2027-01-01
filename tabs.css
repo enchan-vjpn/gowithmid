@@ -1,0 +1,9 @@
+/* Thanh tab chung của cả website, dùng ở mọi trang. */
+:root{--site-h:54px}
+html{scroll-padding-top:var(--site-h)}
+.site-tabs{position:sticky;top:0;z-index:50;height:var(--site-h);display:grid;grid-template-columns:repeat(3,minmax(0,220px));justify-content:center;gap:6px;padding:7px 10px;background:#1d1b3a;font:700 15px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif}
+.site-tabs a{display:flex;align-items:center;justify-content:center;border-radius:10px;color:#fff;text-align:center;text-decoration:none}
+.site-tabs a:hover{background:#3b3863}
+.site-tabs a[aria-current]{background:#ffd23f;color:#1d1b3a}
+.site-tabs a:focus-visible{outline:3px solid #ff9f1c;outline-offset:1px}
+@media(max-width:420px){.site-tabs{font-size:14px;gap:4px;padding-inline:6px}}
