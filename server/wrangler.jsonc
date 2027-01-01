@@ -1,0 +1,18 @@
+{
+  "name": "gowithme-api-server",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "observability": { "enabled": true },
+  "vars": {
+    // Địa chỉ web được phép gọi, cách nhau bằng dấu phẩy, không có "/" ở cuối.
+    "ALLOWED_ORIGINS": "https://enchan-vjpn.github.io,http://localhost:8000",
+    "GEMINI_MODEL": "gemini-3.8-flash",
+    // "true" để AI tra Google Search. Cần gói Gemini trả phí.
+    "USE_SEARCH": "false"
+  },
+  // GEMINI_API_KEY không nằm ở đây. Thêm nó dưới dạng Secret trên Cloudflare.
+  // Mỗi IP khoảng 5 lượt mỗi phút.
+  "ratelimits": [
+    { "name": "RATE_LIMITER", "namespace_id": "1001", "simple": { "limit": 5, "period": 60 } }
+  ]
+}
