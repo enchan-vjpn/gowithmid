@@ -14,5 +14,17 @@
   // Mỗi IP khoảng 5 lượt mỗi phút.
   "ratelimits": [
     { "name": "RATE_LIMITER", "namespace_id": "1001", "simple": { "limit": 5, "period": 60 } }
-  ]
+  ],
+  // Bản xem trước của các nhánh khác main. Nó không tự lấy cài đặt ở trên.
+  // Không có GEMINI_API_KEY nên bản xem trước không gọi AI và không tốn lượt.
+  "previews": {
+    "vars": {
+      "ALLOWED_ORIGINS": "http://localhost:8000",
+      "GEMINI_MODEL": "gemini-3.8-flash",
+      "USE_SEARCH": "false"
+    },
+    "ratelimits": [
+      { "name": "RATE_LIMITER", "namespace_id": "1002", "simple": { "limit": 5, "period": 60 } }
+    ]
+  }
 }
