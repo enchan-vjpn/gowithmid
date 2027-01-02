@@ -5,38 +5,74 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ăn gì, mua gì ở Nhật</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
 <style>
-:root{--red:#c9281c;--ink:#23130f;--sun:#ffc933;--wall:#f3efe9}
+:root{--cream:#fdf0d3;--line:#dccba6;--ink:#2b231d;--red:#b3202b;--wall:#3c423a;--row:30px}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:calc(var(--site-h) + 20px)}
-body{margin:0;background:var(--wall);color:var(--ink);font:500 16px/1.55 "Be Vietnam Pro",system-ui,sans-serif}
-h1,h2,h3,p{margin:0}
-.wrap{max-width:1120px;margin:auto;padding-inline:20px}
-header{background:var(--red);color:#fff;padding:clamp(40px,7vw,84px) 0 clamp(32px,5vw,56px)}
-h1{max-width:11em;font-size:clamp(40px,8vw,84px);font-weight:900;line-height:1.12;letter-spacing:-.02em;text-wrap:balance}
-header p{max-width:36em;margin-top:14px;font-size:18px}
-.pick{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.pick a{padding:12px 20px;border-radius:8px;background:var(--sun);color:var(--ink);font-weight:700;text-decoration:none;box-shadow:0 4px 0 #7d140c}
-.pick a:hover{transform:translateY(2px);box-shadow:0 2px 0 #7d140c}
-a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-section{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,48px);align-items:start;padding-top:clamp(40px,6vw,68px)}
-section>img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;background:#ddd3c6}
-#nuoc>img{object-position:50% 92%}
-h2{font-size:clamp(28px,4.4vw,40px);font-weight:900;line-height:1.2;margin-bottom:12px}
-.say{margin-bottom:12px;padding:14px 18px;border-radius:10px;background:var(--sun)}
-ul{margin:0;padding:0;list-style:none}
-li{display:grid;grid-template-columns:1fr auto;gap:2px 16px;align-items:center;padding:14px 0;border-top:3px dotted #cdbfb0}
-h3{font-size:20px;font-weight:900;line-height:1.3}
-h3 span{display:inline-block;margin-right:8px;font-size:15px;font-weight:500;color:#75584f}
-.area{color:var(--red);font-weight:700;font-size:15px}
-.map{color:inherit;grid-column:2;grid-row:1/span 3;padding:9px 14px;border:2px solid var(--ink);border-radius:8px;font-weight:700;font-size:15px;text-decoration:none;white-space:nowrap}
-.map:hover{background:var(--ink);color:#fff}
-@media(max-width:760px){section{grid-template-columns:minmax(0,1fr)}section>img{aspect-ratio:16/9}}
-footer{padding:48px 0 40px;font-size:14px;color:#694e46}
-footer p+p,details{margin-top:10px}
-summary{cursor:pointer;font-weight:700}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pick a:hover{transform:none}}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--site-h) + 24px)}
+body{margin:0;background:var(--wall);color:var(--ink);font:400 19px/var(--row) "Patrick Hand","Comic Sans MS",cursive;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0;padding:0}ul{list-style:none}
+body::before{content:"";position:absolute;z-index:-1;inset:0 0 auto;height:620px;background:linear-gradient(#121711d9 60%,#12171100)}
+.wall{position:fixed;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;filter:grayscale(.8) sepia(.35) hue-rotate(35deg) brightness(.85)}
+a:focus-visible{outline:3px solid #ffd23f;outline-offset:3px}
+.top{max-width:1120px;margin:auto;padding:clamp(36px,6vw,72px) 20px 40px;color:var(--cream);text-shadow:0 2px 10px #0009}
+h1{font-size:clamp(40px,8vw,84px);font-weight:400;line-height:1.2;text-wrap:balance}
+.top p{max-width:34em;text-wrap:pretty;margin-top:8px;font-size:20px}
+.pick{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.pick a{padding:7px 16px;background:var(--cream);color:var(--ink);text-decoration:none;text-shadow:none;border-radius:3px;box-shadow:0 3px 8px #0007}
+.pick a:nth-child(odd){transform:rotate(-1.5deg)}.pick a:nth-child(even){transform:rotate(1.2deg)}
+.pick a:hover{background:#fff}
+
+/* cuốn sổ mở */
+.book{position:relative;display:grid;grid-template-columns:1fr 1fr;max-width:1120px;margin:0 auto 72px;padding-inline:24px;filter:drop-shadow(0 14px 22px #0009)}
+.page{position:relative;padding:44px 40px 50px 30px}
+.page+.page{padding:44px 30px 50px 46px}
+.page::before{content:"";position:absolute;z-index:-1;inset:0 1px 0 0;border-radius:16px 4px 4px 16px;
+ background:repeating-linear-gradient(transparent 0 calc(var(--row) - 1px),var(--line) calc(var(--row) - 1px) var(--row)) 0 14px,linear-gradient(90deg,var(--cream) 82%,#e9d8b4);
+ -webkit-mask:radial-gradient(circle at calc(100% - 7px) 50%,#0000 8px,#000 9px) 0 0/100% 32px;mask:radial-gradient(circle at calc(100% - 7px) 50%,#0000 8px,#000 9px) 0 0/100% 32px}
+.page+.page::before{inset:0 0 0 1px;border-radius:4px 16px 16px 4px;transform:rotate(.5deg);transform-origin:0 50%;
+ background:repeating-linear-gradient(transparent 0 calc(var(--row) - 1px),var(--line) calc(var(--row) - 1px) var(--row)) 0 14px,linear-gradient(270deg,var(--cream) 82%,#e9d8b4);
+ -webkit-mask-image:radial-gradient(circle at 7px 50%,#0000 8px,#000 9px);mask-image:radial-gradient(circle at 7px 50%,#0000 8px,#000 9px)}
+.book{isolation:isolate}
+section+section{margin-top:36px}
+h2{font-size:34px;font-weight:400;line-height:60px;color:var(--red)}
+.say{margin:6px 0 20px;padding:12px 16px;background:#f4c95d;transform:rotate(-1deg);box-shadow:2px 4px 8px #0004;line-height:26px}
+
+/* mỗi quán: ảnh dán, mũi tên, tên và ghim địa điểm */
+li{display:flex;align-items:center;gap:8px;padding:10px 0}
+li:nth-child(even){flex-direction:row-reverse}
+.pic{flex:none;width:46%;height:150px;object-fit:cover;border-radius:12px;box-shadow:0 5px 12px #0006;background:#d9c9a5}
+li:nth-child(3n+1) .pic{transform:rotate(-3deg)}
+li:nth-child(3n+2) .pic{transform:rotate(2.5deg);border-radius:3px}
+li:nth-child(3n) .pic{width:42%;height:160px;border-radius:50%;transform:rotate(-2deg)}
+.left li:nth-child(odd) .pic{margin-left:-46px}
+.right li:nth-child(even) .pic{margin-right:-46px}
+.txt{flex:1;padding-top:26px;position:relative}
+.arrow{position:absolute;left:-2px;top:-6px;width:46px;height:32px;fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+li:nth-child(even) .arrow{left:auto;right:6px;transform:scaleX(-1)}
+li.bare .txt{padding:0 0 0 8px}
+h3{font-size:24px;font-weight:400;line-height:28px}
+h3 span{display:block;font:500 14px/22px system-ui,sans-serif;color:#6d5b49}
+.pin{display:inline-flex;align-items:center;gap:6px;padding:3px 0;color:var(--red);text-underline-offset:4px}
+.pin:hover{color:var(--ink)}
+.pin svg{flex:none;width:15px;height:20px;fill:#d3222f}
+.txt p{line-height:25px;text-wrap:pretty}
+#dessert li:first-child .pic{object-position:50% 92%}
+.leaf{position:absolute;z-index:2;width:72px;fill:#a8262c;stroke:#6f1219;stroke-width:1.5;stroke-linejoin:round;filter:drop-shadow(0 3px 4px #0007)}
+.l1{top:-30px;left:38%;transform:rotate(18deg)}.l2{bottom:-22px;left:4px;transform:rotate(-24deg);width:84px}
+footer{max-width:1120px;margin:auto;padding:0 20px 40px;color:var(--cream);font:400 14px/1.6 system-ui,sans-serif}
+summary{cursor:pointer;padding:6px 0}
+footer details[open]{padding:10px 16px;background:#1d211cdd;border-radius:8px}
+@media(max-width:820px){
+ .book{grid-template-columns:1fr;max-width:560px;padding-inline:14px;margin-bottom:48px}
+ .page,.page+.page{padding:40px 22px 40px 26px}
+ .page::before,.page+.page::before{inset:0;border-radius:12px;transform:none;-webkit-mask:radial-gradient(circle at 50% 7px,#0000 8px,#000 9px) 50% 0/32px 100%;mask:radial-gradient(circle at 50% 7px,#0000 8px,#000 9px) 50% 0/32px 100%}
+ .page+.page{margin-top:6px}
+ .left li:nth-child(odd) .pic,.right li:nth-child(odd) .pic{margin-left:-32px}
+ .left li:nth-child(even) .pic,.right li:nth-child(even) .pic{margin-right:-28px}
+ .pic{height:132px}li:nth-child(3n) .pic{height:136px;width:44%}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 <link rel="stylesheet" href="../tabs.css">
 </head>
@@ -47,58 +83,70 @@ summary{cursor:pointer;font-weight:700}
  <a href="../yama-chan/">Yama-chan</a>
  <a href="../an-gi/" aria-current="page">Ăn &amp; mua</a>
 </div>
-<header><div class="wrap">
+<img class="wall" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Nonbei_Yokochou_-_Shibuya.jpg/1280px-Nonbei_Yokochou_-_Shibuya.jpg" alt="">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+ <symbol id="leaf" viewBox="0 0 100 110"><path d="M50 4l8 21 12-8-3 22 19-9-5 13 15 3-15 14 7 9-27 3 3 12-13-6v28h-3V78l-13 6 3-12-27-3 7-9L3 46l15-3-5-13 19 9-3-22 12 8z"/></symbol>
+ <symbol id="pin" viewBox="0 0 15 20"><path d="M7.500 0A7.500 7.500 0 000 7.500C0 13 7.500 20 7.500 20S15 13 15 7.500A7.500 7.500 0 007.500 0z"/><circle cx="7.500" cy="7.500" r="2.600" fill="#fdf0d3"/></symbol>
+ <symbol id="arrow" viewBox="0 0 46 32"><path d="M2 5c16-4 30 2 32 21M27 20l7 7 6-9"/></symbol>
+</defs></svg>
+<header class="top">
  <h1>Ăn gì, mua gì ở Nhật?</h1>
  <p>Mấy quán ngon và chỗ mua sắm mình recommend cho mọi người khi đến Nhật du lịch.</p>
  <div class="pick" id="pick"></div>
-</div></header>
-<main class="wrap" id="menu"></main>
-<footer><div class="wrap">
- <details><summary>Nguồn ảnh (Wikimedia Commons)</summary><p id="credit"></p></details>
-</div></footer>
+</header>
+<main id="menu"></main>
+<footer><details><summary>Nguồn ảnh (Wikimedia Commons)</summary><p>Ảnh minh họa, không phải ảnh nào cũng chụp tại quán. <span id="credit"></span></p></details></footer>
 <script>
-// Sửa danh sách ở đây. Mỗi quán: [tên, tên tiếng Nhật, khu vực, ghi chú, từ khoá tìm trên Google Maps]
+// Sửa danh sách ở đây. Mỗi quán: [tên, tên tiếng Nhật, khu vực, ghi chú, từ khoá tìm trên Google Maps, link ảnh, mô tả ảnh, nguồn ảnh]
+// Không có ảnh thì bỏ ba mục cuối.
 const danhSach=[
- {id:"mi",nhom:"Các loại mì",anh:"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/%E9%B6%8F%E5%A4%A9%E3%81%AE%E3%81%86%E3%81%A9%E3%82%93.jpg/960px-%E9%B6%8F%E5%A4%A9%E3%81%AE%E3%81%86%E3%81%A9%E3%82%93.jpg",alt:"Tô mì udon với gà chiên",nguon:"加茂川の民, CC0",loi:"",quan:[
-  ["Udon Shin", "うどん 慎", "Shinjuku", "Udon carbonara. Phải xếp hàng khoảng 40 phút.", "うどん慎 新宿"],
+ {id:"mi",nhom:"Các loại mì",loi:"",quan:[
+  ["Udon Shin", "うどん 慎", "Shinjuku", "Udon carbonara. Phải xếp hàng khoảng 40 phút.", "うどん慎 新宿", "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Shabu_shabu_udon_in_Tokyo.jpg/500px-Shabu_shabu_udon_in_Tokyo.jpg", "Tô udon với thịt và chanh", "Syced, CC0"],
   ["Menchirashi", "麺散", "Harajuku", "Cũng có udon carbonara. Phải xếp hàng khoảng 40 phút.", "麺散 原宿"],
-  ["Teuchi Udon Ura", "手打ちうどん 温羅", "Shinanomachi, Shinjuku", "Udon kiểu local. Quán nằm dưới hầm, tầng B1.", "Teuchi Udon Ura 新宿区信濃町21"],
-  ["Ichiran Ramen", "一蘭", "Nhiều chi nhánh", "Nên chọn độ cay từ 2 đổ lại.", "一蘭 ラーメン"],
-  ["Ramen Karashiya", "らーめん からしや", "Kasai", "Nên ăn mì khô.", "らーめん からしや 江戸川区中葛西"],
-  ["Tsukemen Yasubee", "つけ麺屋 やすべえ", "Nhiều chi nhánh", "Mì chấm.", "つけ麺屋 やすべえ 東京"]
+  ["Teuchi Udon Ura", "手打ちうどん 温羅", "Shinanomachi, Shinjuku", "Udon kiểu local. Quán nằm dưới hầm, tầng B1.", "Teuchi Udon Ura 新宿区信濃町21", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/%E9%B6%8F%E5%A4%A9%E3%81%AE%E3%81%86%E3%81%A9%E3%82%93.jpg/500px-%E9%B6%8F%E5%A4%A9%E3%81%AE%E3%81%86%E3%81%A9%E3%82%93.jpg", "Udon ăn kèm gà chiên", "加茂川の民, CC0"],
+  ["Ichiran Ramen", "一蘭", "Nhiều chi nhánh", "Nên chọn độ cay từ 2 đổ lại.", "一蘭 ラーメン", "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Ichiran_Ramen_normal_type.jpg/500px-Ichiran_Ramen_normal_type.jpg", "Ramen Ichiran", "Nissy-KITAQ, CC BY-SA 3.0"],
+  ["Ramen Karashiya", "らーめん からしや", "Kasai", "Nên ăn mì khô.", "らーめん からしや 江戸川区中葛西", "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Aburasoba-tokyoarea-feb192020.jpg/500px-Aburasoba-tokyoarea-feb192020.jpg", "Mì trộn abura soba", "Nesnad, CC BY 4.0"],
+  ["Tsukemen Yasubee", "つけ麺屋 やすべえ", "Nhiều chi nhánh", "Mì chấm.", "つけ麺屋 やすべえ 東京", "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Tsukemen_bowls.jpg/500px-Tsukemen_bowls.jpg", "Mì chấm tsukemen", "Douglas Perkins, CC0"]
  ]},
- {id:"sushi",nhom:"Sushi",anh:"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Sushi_platter.jpg/960px-Sushi_platter.jpg",alt:"Mâm sushi nhiều loại",nguon:"chidorian from Japan, CC BY-SA 2.0",loi:"Thật ra có thể tạt đại vào một quán nào thấy trên đường. Đồ bên này tươi, ăn quán nào cũng ngon, mua trong siêu thị cũng ổn.",quan:[
-  ["Hama Sushi", "はま寿司", "Nhiều chi nhánh", "Sushi băng chuyền.", "はま寿司 東京"],
-  ["Sushiro", "スシロー", "Nhiều chi nhánh", "Sushi băng chuyền.", "スシロー 東京"],
-  ["Sakura Sushi Kasai", "さくら寿司", "Kasai", "Không nằm ở trung tâm Tokyo.", "さくら寿司 江戸川区中葛西"]
+ {id:"sushi",nhom:"Sushi",loi:"Thật ra có thể tạt đại vào một quán nào thấy trên đường. Đồ bên này tươi, ăn quán nào cũng ngon, mua trong siêu thị cũng ổn.",quan:[
+  ["Hama Sushi", "はま寿司", "Nhiều chi nhánh", "Sushi băng chuyền.", "はま寿司 東京", "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/%E3%81%AF%E3%81%BE%E5%AF%BF%E5%8F%B8_%E7%94%98%E3%82%A8%E3%83%93.jpg/500px-%E3%81%AF%E3%81%BE%E5%AF%BF%E5%8F%B8_%E7%94%98%E3%82%A8%E3%83%93.jpg", "Sushi tôm ở Hama Sushi", "Kyu3, CC BY-SA 4.0"],
+  ["Sushiro", "スシロー", "Nhiều chi nhánh", "Sushi băng chuyền.", "スシロー 東京", "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Sushiro---2022-04-29_007.jpg/500px-Sushiro---2022-04-29_007.jpg", "Đĩa sushi ở Sushiro", "RuinDig/Yuki Uchida, CC BY 4.0"],
+  ["Sakura Sushi Kasai", "さくら寿司", "Kasai", "Không nằm ở trung tâm Tokyo.", "さくら寿司 江戸川区中葛西", "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Sushi_platter.jpg/500px-Sushi_platter.jpg", "Mâm sushi nhiều loại", "chidorian from Japan, CC BY-SA 2.0"]
  ]},
- {id:"lau",nhom:"Lẩu",anh:"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Shabu-shabu-01.jpg/960px-Shabu-shabu-01.jpg",alt:"Thịt thái mỏng nhúng lẩu shabu-shabu",nguon:"jimg944, CC BY 2.0",loi:"",quan:[
-  ["Shabu-Shabu On-Yasai", "しゃぶしゃぶ温野菜", "Nhiều chi nhánh", "", "しゃぶしゃぶ温野菜 東京"],
-  ["Shabu-Shabu Let Us", "しゃぶしゃぶ れたす", "Shibuya", "Chi nhánh Center Gai.", "しゃぶしゃぶ れたす 渋谷センター街店"]
+ {id:"lau",nhom:"Lẩu",loi:"",quan:[
+  ["Shabu-Shabu On-Yasai", "しゃぶしゃぶ温野菜", "Nhiều chi nhánh", "", "しゃぶしゃぶ温野菜 東京", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Shabu_Shabu_in_On-Yasai%2C_Festival_Walk.jpg/500px-Shabu_Shabu_in_On-Yasai%2C_Festival_Walk.jpg", "Bàn lẩu ở On-Yasai", "Andy Li, CC0"],
+  ["Shabu-Shabu Let Us", "しゃぶしゃぶ れたす", "Shibuya", "Chi nhánh Center Gai.", "しゃぶしゃぶ れたす 渋谷センター街店", "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Tajima_Beef_Shabu-Shabu_Hot_Pot_%2825519259666%29.jpg/500px-Tajima_Beef_Shabu-Shabu_Hot_Pot_%2825519259666%29.jpg", "Thịt bò nhúng lẩu", "Nishimuraya Kinosaki Onsen, CC BY 2.0"]
  ]},
- {id:"nuong",nhom:"Đồ nướng",anh:"https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Yakiniku_002.jpg/960px-Yakiniku_002.jpg",alt:"Thịt bò nướng trên vỉ",nguon:"Jonathan Lin, CC BY-SA 2.0",loi:"",quan:[
-  ["Yakiniku King", "焼肉きんぐ", "Nhiều chi nhánh", "", "焼肉きんぐ 東京"]
+ {id:"nuong",nhom:"Đồ nướng",loi:"",quan:[
+  ["Yakiniku King", "焼肉きんぐ", "Nhiều chi nhánh", "", "焼肉きんぐ 東京", "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Yakiniku_002.jpg/500px-Yakiniku_002.jpg", "Thịt bò nướng trên vỉ", "Jonathan Lin, CC BY-SA 2.0"]
  ]},
- {id:"banhxeo",nhom:"Bánh xèo Nhật",anh:"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Okonomiyaki_001.jpg/960px-Okonomiyaki_001.jpg",alt:"Okonomiyaki phủ sốt và mayonnaise",nguon:"ume-y, CC BY 2.0",loi:"",quan:[
-  ["Okonomiyaki Yai-Yai", "やいやい", "Harajuku", "", "お好み焼き やいやい 神宮前"]
+ {id:"banhxeo",nhom:"Bánh xèo Nhật",loi:"",quan:[
+  ["Okonomiyaki Yai-Yai", "やいやい", "Harajuku", "", "お好み焼き やいやい 神宮前", "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Okonomiyaki_001.jpg/500px-Okonomiyaki_001.jpg", "Okonomiyaki", "ume-y, CC BY 2.0"]
  ]},
- {id:"nuoc",nhom:"Trà sữa, cà phê, pancake",anh:"https://upload.wikimedia.org/wikipedia/commons/a/a2/Bubble_Tea.png",alt:"Ly trà sữa trân châu",nguon:"Howief, CC BY-SA 3.0",loi:"",quan:[
-  ["Chun Shui Tang", "春水堂", "Nhiều chi nhánh", "Trà sữa Đài Loan.", "春水堂 東京"],
+ {id:"dessert",nhom:"Dessert",loi:"",quan:[
+  ["Chun Shui Tang", "春水堂", "Nhiều chi nhánh", "Trà sữa Đài Loan.", "春水堂 東京", "https://upload.wikimedia.org/wikipedia/commons/a/a2/Bubble_Tea.png", "Trà sữa trân châu", "Howief, CC BY-SA 3.0"],
   ["Starbucks Reserve Roastery Tokyo", "", "Nakameguro", "Sát con kênh có nhiều hoa anh đào.", "Starbucks Reserve Roastery Tokyo"],
-  ["Original Pancake House", "", "Shinjuku", "", "Original Pancake House Lumine Est Shinjuku"]
+  ["Original Pancake House", "", "Shinjuku", "", "Original Pancake House Lumine Est Shinjuku", "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/2-22-2025_Dutch_baby_pancake_%2812_of_12%29.jpg/500px-2-22-2025_Dutch_baby_pancake_%2812_of_12%29.jpg", "Bánh Dutch baby", "Wheeler Cowperthwaite, CC BY 2.0"]
  ]},
- {id:"muasam",nhom:"Mua sắm",anh:"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Ginza-WAKO_at_night.jpg/960px-Ginza-WAKO_at_night.jpg",alt:"Khu Ginza buổi tối",nguon:"Kakidai, CC BY-SA 4.0",loi:"",quan:[
-  ["Uniqlo Ginza", "ユニクロ 銀座店", "Ginza", "Quần áo.", "ユニクロ 銀座店"],
-  ["Don Quijote Ginza", "ドン・キホーテ", "Ginza", "Bánh kẹo, mỹ phẩm.", "ドン・キホーテ 銀座本館"],
-  ["Matsumoto Kiyoshi", "マツモトキヨシ", "Nhiều chi nhánh", "Mỹ phẩm.", "マツモトキヨシ 東京"],
+ {id:"muasam",nhom:"Mua sắm",loi:"",quan:[
+  ["Uniqlo Ginza", "ユニクロ 銀座店", "Ginza", "Quần áo.", "ユニクロ 銀座店", "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Uniqlo_Ginza_%2835327998300%29.jpg/500px-Uniqlo_Ginza_%2835327998300%29.jpg", "Bên trong Uniqlo Ginza", "othree, CC BY 2.0"],
+  ["Don Quijote Ginza", "ドン・キホーテ", "Ginza", "Bánh kẹo, mỹ phẩm.", "ドン・キホーテ 銀座本館", "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Cut-rate_store_%22Don_Quixote%22_-_panoramio.jpg/500px-Cut-rate_store_%22Don_Quixote%22_-_panoramio.jpg", "Một cửa hàng Don Quijote", "Masato OTA, CC BY-SA 3.0"],
+  ["Matsumoto Kiyoshi", "マツモトキヨシ", "Nhiều chi nhánh", "Mỹ phẩm.", "マツモトキヨシ 東京", "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Matsumotokiyoshi_Shinsaibashi_store.jpg/500px-Matsumotokiyoshi_Shinsaibashi_store.jpg", "Một cửa hàng Matsumoto Kiyoshi", "Tokumeigakarinoaoshima, CC BY-SA 4.0"],
   ["Mitsui Outlet Park Yokohama Bayside", "", "Yokohama", "Đi chơi Yokohama sẵn ghé mua sắm.", "三井アウトレットパーク 横浜ベイサイド"]
  ]}
 ];
+// Mỗi dòng là một cuốn sổ mở: [các mục ở trang trái, các mục ở trang phải]
+const so=[
+ [["mi"],["sushi","lau"]],
+ [["nuong","banhxeo","dessert"],["muasam"]]
+];
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const $=id=>document.getElementById(id);
+const veQuan=([ten,nhat,khu,ghi,tim,anh,alt])=>`<li class="${anh?"":"bare"}">${anh?`<img class="pic" src="${esc(anh)}" alt="${esc(alt)}" loading="lazy">`:""}<div class="txt">${anh?'<svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg>':""}<h3>${esc(ten)}${nhat?`<span lang="ja">${esc(nhat)}</span>`:""}</h3><a class="pin" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(tim)}" aria-label="Bản đồ: ${esc(ten)}, ${esc(khu)}"><svg aria-hidden="true"><use href="#pin"/></svg>${esc(khu)}</a>${ghi?`<p>${esc(ghi)}</p>`:""}</div></li>`;
+const veMuc=id=>{const g=danhSach.find(x=>x.id===id);return `<section id="${g.id}"><h2>${esc(g.nhom)}</h2>${g.loi?`<p class="say">${esc(g.loi)}</p>`:""}<ul>${g.quan.map(veQuan).join("")}</ul></section>`};
 $("pick").innerHTML=danhSach.map(g=>`<a href="#${g.id}">${esc(g.nhom)}</a>`).join("");
-$("menu").innerHTML=danhSach.map(g=>`<section id="${g.id}"><img src="${esc(g.anh)}" alt="${esc(g.alt)}" loading="lazy"><div><h2>${esc(g.nhom)}</h2>${g.loi?`<p class="say">${esc(g.loi)}</p>`:""}<ul>${g.quan.map(([ten,nhat,khu,ghi,tim])=>`<li><h3>${esc(ten)} ${nhat?`<span lang="ja">${esc(nhat)}</span>`:""}</h3>${khu?`<p class="area">${esc(khu)}</p>`:""}${ghi?`<p>${esc(ghi)}</p>`:""}<a class="map" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(tim)}" aria-label="Bản đồ: ${esc(ten)}">Bản đồ</a></li>`).join("")}</ul></div></section>`).join("");
-$("credit").textContent=danhSach.map(g=>`${g.alt}: ${g.nguon}`).join(" · ");
+$("menu").innerHTML=so.map(([t,p])=>`<div class="book"><svg class="leaf l1" viewBox="0 0 100 110" aria-hidden="true"><use href="#leaf"/></svg><svg class="leaf l2" viewBox="0 0 100 110" aria-hidden="true"><use href="#leaf"/></svg><div class="page left">${t.map(veMuc).join("")}</div><div class="page right">${p.map(veMuc).join("")}</div></div>`).join("");
+$("credit").textContent=["Nền: Joi Ito from Inbamura, Japan, CC BY 2.0",...danhSach.flatMap(g=>g.quan).filter(q=>q[5]).map(q=>`${q[6]}: ${q[7]}`)].join(" · ");
 </script>
 </body>
 </html>
